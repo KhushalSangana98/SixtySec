@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:37:19.054Z",
+ "updated": "2026-12-27T11:45:41.225Z",
  "stories": [
   {
    "id": "orlando-health-confirms-artex-ai-cyberattack-behind-hospital",
@@ -627,7 +627,9 @@
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
    "date": "2026-12-24T12:34:14.000Z",
-   "also": [],
+   "also": [
+    "The Hacker News"
+   ],
    "claim": false,
    "by": "feed"
   },

@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T11:47:09.409Z",
+ "updated": "2026-12-27T11:47:50.979Z",
  "stories": [
   {
    "id": "orlando-health-confirms-artex-ai-cyberattack-behind-hospital",
    "cats": [
     "malware"
    ],
-   "fig": "Orlando",
+   "fig": "Artex",
    "figLabel": "attack",
    "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
    "text": "Orlando Health confirms an Artex AI attack forced hospitals to use paper records as it works to restore systems and contain the breach.",
@@ -138,7 +138,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Kali",
+   "fig": "GNOME",
    "figLabel": "vulnerability",
    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
    "text": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.…",
@@ -333,7 +333,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "From",
+   "fig": "Russian",
    "figLabel": "attack",
    "title": "From the Russian Business Network to Modern Cybercrime Empires",
    "text": "From the Russian Business Network to Modern Cybercrime Empires: Understanding the Organizations Behind Digital Crime The Russian Business Network (RBN) was one of the earliest examples of cybercrime operating as an organized industry.",
@@ -398,7 +398,7 @@
     "vulns",
     "malware"
    ],
-   "fig": "Other",
+   "fig": "Round-up",
    "figLabel": "vulnerability",
    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
    "text": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
@@ -433,7 +433,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Finds",
+   "fig": "wolfSSL",
    "figLabel": "vulnerability",
    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
    "text": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.",
@@ -535,7 +535,7 @@
    "cats": [
     "hackers"
    ],
-   "fig": "Pentagon",
+   "fig": "Hackers",
    "figLabel": "hacker activity",
    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
    "text": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
@@ -551,7 +551,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Plant",
+   "fig": "Attack",
    "figLabel": "attack",
    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
    "text": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.",
@@ -567,7 +567,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "ThreatsDay",
+   "fig": "Round-up",
    "figLabel": "attack",
    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
    "text": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too.",
@@ -620,7 +620,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Orders",
+   "fig": "CatDV",
    "figLabel": "vulnerability",
    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
    "text": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.",
@@ -638,7 +638,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Movable",
+   "fig": "Flaw",
    "figLabel": "vulnerability",
    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
    "text": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.",
@@ -706,7 +706,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Uncover",
+   "fig": "Hugging",
    "figLabel": "attack",
    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
    "text": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.",
@@ -722,7 +722,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Exploit",
+   "fig": "Trellix",
    "figLabel": "vulnerability",
    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
    "text": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
@@ -738,7 +738,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Open",
+   "fig": "Anthropic",
    "figLabel": "vulnerability",
    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
    "text": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.",
@@ -819,7 +819,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Anthropic",
+   "fig": "Flaw",
    "figLabel": "vulnerability",
    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
    "text": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026.",
@@ -921,7 +921,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Sync",
+   "fig": "WhatsApp",
    "figLabel": "attack",
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
    "text": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.",
@@ -969,7 +969,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Uses",
+   "fig": "Attack",
    "figLabel": "attack",
    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
    "text": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.",
@@ -1001,7 +1001,7 @@
    "cats": [
     "breaches"
    ],
-   "fig": "Game",
+   "fig": "itch.io",
    "figLabel": "data breach",
    "title": "Game marketplace itch.io discloses data breach affecting early users",
    "text": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server.…",
@@ -1097,7 +1097,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Deploy",
+   "fig": "DarkSword",
    "figLabel": "attack",
    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
    "text": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets.",
@@ -1113,7 +1113,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Calls",
+   "fig": "ServiceNow",
    "figLabel": "vulnerability",
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
    "text": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.",
@@ -1146,7 +1146,7 @@
     "breaches",
     "malware"
    ],
-   "fig": "Behind",
+   "fig": "Ivanti",
    "figLabel": "data breach",
    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
    "text": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in.",
@@ -1197,7 +1197,7 @@
     "breaches",
     "vulns"
    ],
-   "fig": "Breaches",
+   "fig": "W3C",
    "figLabel": "data breach",
    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
    "text": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off.",
@@ -1213,8 +1213,8 @@
    "cats": [
     "malware"
    ],
-   "fig": "365",
-   "figLabel": "accounts",
+   "fig": "Demon",
+   "figLabel": "attack",
    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
    "text": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.",
    "source": "The Hacker News",
@@ -1229,7 +1229,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Abuse",
+   "fig": "PyMilvus",
    "figLabel": "attack",
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
    "text": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.",
@@ -1245,7 +1245,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Tophants",
+   "fig": "MopMonk",
    "figLabel": "vulnerability",
    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
    "text": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
@@ -1294,7 +1294,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Apple",
+   "fig": "iPhone",
    "figLabel": "vulnerability",
    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
    "text": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.",
@@ -1310,7 +1310,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Takes",
+   "fig": "Attack",
    "figLabel": "attack",
    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
    "text": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert.",
@@ -1342,7 +1342,7 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Chains",
+   "fig": "RCS",
    "figLabel": "vulnerability",
    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
    "text": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
@@ -1359,7 +1359,7 @@
     "hackers",
     "malware"
    ],
-   "fig": "Suspected",
+   "fig": "ValleyRAT",
    "figLabel": "hacker activity",
    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
    "text": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities.",
@@ -1375,7 +1375,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Recap",
+   "fig": "Round-up",
    "figLabel": "attack",
    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
    "text": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware.",
@@ -1391,7 +1391,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Agent",
+   "fig": "skills.sh",
    "figLabel": "attack",
    "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "text": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.",
@@ -1407,7 +1407,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Run",
+   "fig": "Gemini",
    "figLabel": "attack",
    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
    "text": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download.",
@@ -1423,7 +1423,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Investment",
+   "fig": "iOS",
    "figLabel": "attack",
    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
    "text": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET.",

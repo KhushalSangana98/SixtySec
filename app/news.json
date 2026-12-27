@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-27T14:06:11.584Z",
+ "updated": "2026-12-27T15:16:50.601Z",
  "stories": [
+  {
+   "id": "nvd-cve-2026-160567",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160567",
+   "figLabel": "severity 9.1 out of 10",
+   "title": "New critical flaw: CVE-2026-160567",
+   "text": "OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_file and write_file to read and overwrite workspace files, and abuse /ui/api to read configuration and generate team invites.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160567",
+   "date": "2026-12-27T14:19:44.177Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160556",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160556",
+   "figLabel": "severity 9.1 out of 10",
+   "title": "New critical flaw: CVE-2026-160556",
+   "text": "omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST request to /remove with a crafted file parameter passed to os.RemoveAll() to recursively delete files and directories writable by the process.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160556",
+   "date": "2026-12-27T14:19:41.893Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160555",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160555",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-160555",
+   "text": "brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into the username or password parameter, which start_service() concatenates into os.system() calls, executing commands as the brook-web process.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160555",
+   "date": "2026-12-27T14:19:41.713Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160551",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160551",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-160551",
+   "text": "SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. Attackers can send requests to function/api.php and function/postshare.php to read storage access and secret keys via getPolicyInfo, change the administrator password, rename files, delete storage policies, and create shares.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160551",
+   "date": "2026-12-27T14:19:40.917Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160180",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160180",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-160180",
+   "text": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160180",
+   "date": "2026-12-27T14:19:39.937Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
   {
    "id": "nvd-cve-2026-160176",
    "cats": [

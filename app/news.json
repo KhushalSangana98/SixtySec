@@ -1,6 +1,135 @@
 {
- "updated": "2026-12-27T18:50:19.625Z",
+ "updated": "2026-12-27T22:50:27.527Z",
  "stories": [
+  {
+   "id": "group-wasp",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "Wasp",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: Wasp",
+   "text": "Wasp has been added to a public tracker of ransomware groups. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/wasp",
+   "date": "2026-12-27T22:50:27.527Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "nvd-cve-2026-160317",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160317",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-160317",
+   "text": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is able to address this issue. It is advisable to upgrade the affected component.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317",
+   "date": "2026-12-27T22:19:00.697Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "vodafone-uk-contacts-25-000-customers-after-cyberattack",
+   "cats": [
+    "breaches",
+    "malware"
+   ],
+   "fig": "25,000",
+   "figLabel": "customers",
+   "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
+   "text": "Vodafone says hackers accessed limited data from fewer than 25,000 UK customers, adding to a wave of cyberattacks hitting British companies. Vodafone is the latest British company to report a cyberattack this December.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
+   "date": "2026-12-27T21:57:18.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-160310",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160310",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-160310",
+   "text": "A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument serviceName can lead to path traversal. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160310",
+   "date": "2026-12-27T21:18:01.777Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160309",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160309",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-160309",
+   "text": "A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown processing of the file /ws/serviceLogs of the component serviceLogs WebSocket Endpoint. Performing a manipulation of the argument composeInternalService results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160309",
+   "date": "2026-12-27T21:18:01.523Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160308",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160308",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-160308",
+   "text": "A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing authorization. The attack may be performed from remote. The exploit has been disclosed to the public and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160308",
+   "date": "2026-12-27T20:19:40.333Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160307",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160307",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-160307",
+   "text": "A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to be carried out remotely. The exploit has been published and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160307",
+   "date": "2026-12-27T20:19:40.080Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "security-affairs-ai-cybersecurity-newsletter-round-14",
+   "cats": [
+    "malware"
+   ],
+   "fig": "AFFAIRS",
+   "figLabel": "attack",
+   "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14",
+   "text": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape I’m thrilled to announce the release of my new book!",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206653/ai/security-affairs-ai-cybersecurity-newsletter-round-14.html",
+   "date": "2026-12-27T19:12:45.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "nvd-cve-2026-160242",
    "cats": [

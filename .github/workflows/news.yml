@@ -1,7 +1,7 @@
 name: Update news and publish app
 on:
   schedule:
-    - cron: '17,47 * * * *'
+    - cron: '8,38 * * * *'
   workflow_dispatch:
   push:
     branches: [main]

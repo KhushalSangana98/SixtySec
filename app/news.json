@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-27T15:16:50.601Z",
+ "updated": "2026-12-27T18:50:19.625Z",
  "stories": [
+  {
+   "id": "nvd-cve-2026-160242",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160242",
+   "figLabel": "severity 9.6 out of 10",
+   "title": "New critical flaw: CVE-2026-160242",
+   "text": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit has been disclosed publicly and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160242",
+   "date": "2026-12-27T18:19:23.960Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160196",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160196",
+   "figLabel": "severity 9.6 out of 10",
+   "title": "New critical flaw: CVE-2026-160196",
+   "text": "A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminal_mux.go of the component Terminal Mux WebSocket. Performing a manipulation results in missing authorization. The attack is possible to be carried out remotely. The exploit has been made public and could be used. Upgrading to version 0.14.6 will fix this issue.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160196",
+   "date": "2026-12-27T17:18:00.140Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "vodafone-data-breach-exposes-banking-details-of-some-uk-cust",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "25,000",
+   "figLabel": "customers",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "text": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "date": "2026-12-27T16:40:59.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "security-affairs-malware-newsletter-round-128",
+   "cats": [
+    "malware"
+   ],
+   "fig": "AFFAIRS",
+   "figLabel": "attack",
+   "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128",
+   "text": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter I’m thrilled to announce the release of my new book!",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206609/breaking-news/security-affairs-malware-newsletter-round-128.html",
+   "date": "2026-12-27T16:17:04.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "rogers-warns-of-data-breach-impacting-internet-and-tv-custom",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Rogers",
+   "figLabel": "data breach",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "text": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "date": "2026-12-27T15:37:46.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-160185",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160185",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-160185",
+   "text": "A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the file /bin/v-change-web-domain-ftp-path. This manipulation of the argument ftp_path causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.10.6 can resolve this issue. Patch name: cd8970d37cf1d12584071ee057a186f68e42ee5f.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160185",
+   "date": "2026-12-27T15:18:08.020Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
   {
    "id": "nvd-cve-2026-160567",
    "cats": [

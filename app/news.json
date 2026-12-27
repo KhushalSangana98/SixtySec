@@ -1,0 +1,561 @@
+{
+ "updated": "2026-12-27T10:38:00.000Z",
+ "stories": [
+  {
+   "id": "19-ransomware-groups-surface-in-a-single-month",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "19",
+   "figLabel": "new names in December",
+   "title": "19 ransomware groups surface in a single month",
+   "text": "Leak-site tracking shows 19 groups with their first listed victim in December, including Redwire, 2027 Dataleaks, Team13, EXFS and RX00RX. Total claims reached 1,717, against 1,385 in November. Some names could be older crews rebranding, and claims come from the criminals.",
+   "source": "HackerFeeds",
+   "url": "https://hackerfeeds.com/ransomware/reports/2026-12",
+   "date": "2026-12-27T06:00:00.000Z",
+   "also": [],
+   "claim": true,
+   "by": "editor"
+  },
+  {
+   "id": "two-old-linux-tcp-bugs-chained-for-remote-root",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Linux kernel",
+   "figLabel": "public exploit",
+   "title": "Two old Linux TCP bugs chained for remote root",
+   "text": "Researcher Hyunwoo Kim combined older kernel flaws with an information leak to run commands as root over the network, without logging in. It worked in a lab setup, but the exploit code is now public.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+   "date": "2026-12-26T18:02:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "orlando-health-takes-systems-offline-after-ai-powered-attack",
+   "cats": [
+    "malware"
+   ],
+   "fig": "ARTEX",
+   "figLabel": "AI-powered attack",
+   "title": "Orlando Health takes systems offline after AI-powered attack",
+   "text": "The Florida health system has confirmed that an attack called ARTEX caused its disruption. It had to disconnect IT systems. The organisation describes the attack as AI-powered.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "date": "2026-12-26T16:49:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "coinbase-deposit-bug-lets-thieves-take-company-funds",
+   "cats": [
+    "malware",
+    "vulns"
+   ],
+   "fig": "Coinbase",
+   "figLabel": "corporate funds stolen",
+   "title": "Coinbase deposit bug lets thieves take company funds",
+   "text": "Attackers abused a flaw in deposit processing on Christmas Day. Reports put suspicious withdrawals at $80 million or more, while Coinbase calls its loss small. The company says the bug is fixed and customer money was not touched.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "date": "2026-12-26T15:32:00.000Z",
+   "also": [
+    "The Hacker News",
+    "Security Affairs"
+   ],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "nexi-breach-exposes-payment-card-data-including-some-cvvs",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "42,000",
+   "figLabel": "transactions exposed",
+   "title": "Nexi breach exposes payment card data, including some CVVs",
+   "text": "Italian payments company Nexi says attackers stole card and transaction details covering about 42,000 transactions. It spotted the intrusion on December 10. Security codes were taken too, though only in a limited number of cases. Nobody has been named as responsible.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "date": "2026-12-26T08:47:00.000Z",
+   "also": [
+    "Security Affairs"
+   ],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "card-skimmer-found-on-fashion-retailer-supre-s-checkout",
+   "cats": [
+    "breaches",
+    "malware"
+   ],
+   "fig": "32,000+",
+   "figLabel": "customers possibly hit",
+   "title": "Card skimmer found on fashion retailer Supré’s checkout",
+   "text": "Malicious code on the Australian retailer’s checkout page may have copied payment card details from more than 32,000 customers. The skimmer moved data out over WebRTC, the browser technology normally used for video calls. Recent shoppers should watch their card statements.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "date": "2026-12-26T06:46:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "interpol-fraud-operation-identifies-5-760-suspects",
+   "cats": [
+    "malware"
+   ],
+   "fig": "$142 million",
+   "figLabel": "seized",
+   "title": "INTERPOL fraud operation identifies 5,760 suspects",
+   "text": "Police working together under Operation HAECHI-VII seized about $142 million linked to online fraud and identified 5,760 suspects. INTERPOL coordinated the effort.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "date": "2026-12-25T22:10:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "university-firewall-hijacked-to-scan-wordpress-sites",
+   "cats": [
+    "malware"
+   ],
+   "fig": "351,000",
+   "figLabel": "sites scanned",
+   "title": "University firewall hijacked to scan WordPress sites",
+   "text": "An attacker took over a firewall at an Indonesian university and used it as a launch point. From there, over 351,000 WordPress sites were scanned. Site owners should update plugins and review admin accounts.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "date": "2026-12-25T18:28:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "adminer-login-page-flaw-allows-code-execution",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "9.8",
+   "figLabel": "severity score",
+   "title": "Adminer login page flaw allows code execution",
+   "text": "Adminer 6.3.4 closes a critical hole that lets attackers run code without logging in. The official Docker image was still shipping a vulnerable version when this was reported, so check which version your container actually runs.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "date": "2026-12-25T15:53:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "lazarus-rebuilds-its-blindingcan-backdoor",
+   "cats": [
+    "hackers",
+    "malware"
+   ],
+   "fig": "Lazarus",
+   "figLabel": "North Korea-linked",
+   "title": "Lazarus rebuilds its BLINDINGCAN backdoor",
+   "text": "The North Korea-linked group has rewritten an old spying tool and used it on a machine in Japan in November. The attack also carried tools that unlock passwords saved in Chrome and Edge. Related infections turned up in the Philippines.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "date": "2026-12-25T10:01:00.000Z",
+   "also": [
+    "Security Affairs"
+   ],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "iphone-flaw-let-nearby-attackers-open-airdrop-files",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "iOS",
+   "figLabel": "AirDrop flaw",
+   "title": "iPhone flaw let nearby attackers open AirDrop files",
+   "text": "A certificate weakness allowed someone close by to push PDFs that opened on an iPhone without a tap. Apple fixed it in iOS 27.3.1. It is tracked as CVE-2026-114015, and installing the update is the remedy.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "date": "2026-12-25T06:53:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "google-finds-backdoor-in-debian-s-anacron-package",
+   "cats": [
+    "vulns",
+    "malware"
+   ],
+   "fig": "Anacron",
+   "figLabel": "hidden backdoor",
+   "title": "Google finds backdoor in Debian’s Anacron package",
+   "text": "Versions 2.3-46 to 2.3-53 of the Linux task scheduler package hid code that lets a local user gain root. Ubuntu 26.10 and Kali were affected as well. Debian’s fix is 2.3-53.1. The issue is tracked as CVE-2026-159651.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "date": "2026-12-25T05:46:00.000Z",
+   "also": [
+    "BleepingComputer",
+    "Security Affairs"
+   ],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "singapore-s-nhg-health-discloses-patient-data-breach",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "1.1 million",
+   "figLabel": "people affected",
+   "title": "Singapore’s NHG Health discloses patient data breach",
+   "text": "Someone got into a customer management system at NHG Health, exposing names, contact details, national ID numbers and some chronic disease codes. Officials found no sign that data was copied out, and no ransom demand. They suspect an opportunistic attack helped by AI tools.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "date": "2026-12-24T20:35:00.000Z",
+   "also": [
+    "Security Affairs"
+   ],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "kfc-japan-warns-app-users-after-cloud-vendor-is-hacked",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "17.45 million",
+   "figLabel": "accounts under review",
+   "title": "KFC Japan warns app users after cloud vendor is hacked",
+   "text": "Intruders reached an analytics service that KFC Japan rents from another company. Names, phone numbers and birth dates may be exposed, and some prepaid card functions are paused. The 17.45 million figure is everyone being checked, not confirmed victims.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "date": "2026-12-24T14:00:00.000Z",
+   "also": [
+    "Security Affairs"
+   ],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "papercut-print-servers-under-attack-with-no-patch-yet",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "PaperCut",
+   "figLabel": "actively exploited",
+   "title": "PaperCut print servers under attack with no patch yet",
+   "text": "Attackers are chaining several unpatched flaws in PaperCut NG and MF servers that face the internet, with help from AI tools. Fixes are due on December 29. Until then, PaperCut’s advice is to disconnect exposed servers.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "date": "2026-12-24T13:02:00.000Z",
+   "also": [
+    "The Hacker News",
+    "Security Affairs"
+   ],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "zero-day-used-to-breach-scylladb-cloud",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "ScyllaDB",
+   "figLabel": "cloud environment",
+   "title": "Zero-day used to breach ScyllaDB Cloud",
+   "text": "An attacker used a previously unknown flaw to get into ScyllaDB’s development, build and production environments. Customer data and source code were both exposed. Teams running databases on ScyllaDB Cloud should follow the company’s notices closely.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "date": "2026-12-24T12:19:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "microsoft-offers-workarounds-for-unpatched-smb-flaw",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Windows SMB",
+   "figLabel": "no patch yet",
+   "title": "Microsoft offers workarounds for unpatched SMB flaw",
+   "text": "A weakness in Windows file sharing can let attackers open shared files without valid credentials. There is no patch yet. Microsoft has published temporary mitigations, which administrators should apply first on servers that hold sensitive shares.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "date": "2026-12-24T10:50:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "mongodb-ops-manager-bug-allows-admin-takeover",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "MongoDB",
+   "figLabel": "Ops Manager",
+   "title": "MongoDB Ops Manager bug allows admin takeover",
+   "text": "A critical flaw could let an attacker reset the Global Owner password and take full administrative control. It affects Ops Manager, the tool companies use to run their MongoDB deployments. Update it promptly and limit who can reach it over the network.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "date": "2026-12-24T09:49:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "casio-customer-records-exposed-through-yotpo-hack",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "1.35 million",
+   "figLabel": "customer records",
+   "title": "Casio customer records exposed through Yotpo hack",
+   "text": "Casio says 1.35 million customer records leaked, but not from its own systems. The break-in happened at Yotpo, an outside provider it uses. It is another reminder that a company’s data is only as safe as the suppliers holding it.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "date": "2026-12-23T20:56:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "omaha-confirms-ransomware-attack-and-data-theft",
+   "cats": [
+    "ransomware",
+    "breaches"
+   ],
+   "fig": "500,000",
+   "figLabel": "residents, nearly",
+   "title": "Omaha confirms ransomware attack and data theft",
+   "text": "The city of Omaha, Nebraska says hackers are extorting it after stealing data on its nearly 500,000 residents. Several other American local governments are dealing with incidents of their own, and some states have declared cyber emergencies.",
+   "source": "The Record",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "date": "2026-12-23T20:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "web-standards-body-w3c-resets-every-password-after-hack",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "W3C",
+   "figLabel": "all passwords reset",
+   "title": "Web standards body W3C resets every password after hack",
+   "text": "The organisation behind core web standards was breached, and it has forced a password reset for all accounts. Exposed material includes login credentials, internal databases, emails, documents and source code. If you have a W3C account and reused that password elsewhere, change it there too.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "date": "2026-12-23T18:33:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "movable-type-sites-can-be-taken-over-remotely",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-125615",
+   "figLabel": "Movable Type",
+   "title": "Movable Type sites can be taken over remotely",
+   "text": "The setup script mt-wizard.cgi can be tricked into running operating system commands, with no login needed. CISA says it is being exploited, together with a second flaw, CVE-2026-144980, that leaks sensitive information.",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-23T18:00:00.000Z",
+   "also": [
+    "SecurityWeek"
+   ],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "catdv-bug-lets-strangers-create-admin-accounts",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-156441",
+   "figLabel": "Quantum CatDV Server",
+   "title": "CatDV bug lets strangers create admin accounts",
+   "text": "Quantum CatDV Server fails to check who is asking, so an outsider can create an administrator account and sign in with it. CISA reports real attacks and set a December 26 deadline for US federal agencies.",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-23T17:59:00.000Z",
+   "also": [
+    "SecurityWeek"
+   ],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "fidelity-s-uk-arm-joins-run-of-investment-platform-breaches",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Fidelity",
+   "figLabel": "UK arm",
+   "title": "Fidelity’s UK arm joins run of investment platform breaches",
+   "text": "Fidelity International’s UK business has reported a data breach. Hargreaves Lansdown and AJ Bell also suffered cyber incidents shortly before Christmas, making this the latest in a cluster hitting British investment platforms.",
+   "source": "The Record",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "date": "2026-12-23T16:30:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "ai-assisted-hackers-go-after-aerospace-and-defence",
+   "cats": [
+    "hackers"
+   ],
+   "fig": "130+",
+   "figLabel": "organisations targeted",
+   "title": "AI-assisted hackers go after aerospace and defence",
+   "text": "A campaign using AI tools has targeted more than 130 organisations in the United States and Europe. The list includes weapons makers, component suppliers and policy institutions, which suggests interest in the whole defence supply chain rather than only its biggest names.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "date": "2026-12-23T13:49:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "survey-vendor-hack-puts-sompo-records-at-risk",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "27.57 million",
+   "figLabel": "records at risk",
+   "title": "Survey vendor hack puts Sompo records at risk",
+   "text": "Up to 27.57 million Sompo records may be exposed after attackers broke into i-entry, a customer survey system. Scala Communications, an outside provider, runs it. The number is the maximum possible, not a confirmed count.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "date": "2026-12-23T11:49:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "servicenow-flaw-used-in-attacks",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-138442",
+   "figLabel": "ServiceNow AI Platform",
+   "title": "ServiceNow flaw used in attacks",
+   "text": "An attacker with no account can escape the script sandbox and run code on an affected ServiceNow instance. CISA confirmed active exploitation on December 22 and gave US federal agencies until December 25 to act.",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-22T18:00:00.000Z",
+   "also": [
+    "SecurityWeek"
+   ],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "apple-backup-flaw-exploited-in-the-wild",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-145459",
+   "figLabel": "Apple iOS and iPadOS",
+   "title": "Apple backup flaw exploited in the wild",
+   "text": "A booby-trapped database file, processed while a device is being backed up, can lead to code running on it. CISA lists this iOS and iPadOS bug as actively exploited. Install the latest update on your iPhone or iPad.",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-22T17:59:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "nemesiis-one-web-request-can-hijack-windows-servers",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-142748",
+   "figLabel": "ASP.NET on IIS",
+   "title": "NemesIIS: one web request can hijack Windows servers",
+   "text": "A single crafted request can run code on Windows web servers using ASP.NET with IIS, even with default applications. CISA urged immediate patching on December 10. A related bug, CVE-2026-105519, joined its exploited list as well.",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+   "date": "2026-12-10T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "whitearmor-new-group-demanding-over-35-million",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "WhiteArmor",
+   "figLabel": "new extortion group",
+   "title": "WhiteArmor: new group demanding over $35 million",
+   "text": "WhiteArmor appeared in October and lists victims in transport, healthcare and technology, mostly in the Americas. It seems to steal data rather than encrypt it, using weak or stolen passwords. It also tries to recruit company insiders. Its victim claims are not all verified.",
+   "source": "Bitdefender",
+   "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-december-2026",
+   "date": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "claim": true,
+   "by": "editor"
+  },
+  {
+   "id": "eclipse-ransomware-is-a-rebrand-of-losttrust",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "Eclipse",
+   "figLabel": "formerly LostTrust",
+   "title": "Eclipse ransomware is a rebrand of LostTrust",
+   "text": "Researchers tied the two names together through shared infrastructure, including a control server. LostTrust has operated since September 2023. Under its new name, Eclipse charges affiliates $300 to join and lets them keep everything from their first successful attack.",
+   "source": "Bitdefender",
+   "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-december-2026",
+   "date": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "editor"
+  },
+  {
+   "id": "researchers-doubt-n0n-s-long-victim-list",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "N0n",
+   "figLabel": "claims in doubt",
+   "title": "Researchers doubt N0n’s long victim list",
+   "text": "N0n ranks among the busiest ransomware names by victims posted. Bitdefender advises caution: there are signs the group misrepresents both its operations and who it has hit. A listing on its site should not be read as proof of a breach.",
+   "source": "Bitdefender",
+   "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-december-2026",
+   "date": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "claim": true,
+   "by": "editor"
+  },
+  {
+   "id": "noname057-publishes-list-of-alleged-russian-dissenters",
+   "cats": [
+    "hackers"
+   ],
+   "fig": "NoName057",
+   "figLabel": "pro-Russian hacktivists",
+   "title": "NoName057 publishes list of alleged Russian dissenters",
+   "text": "The pro-Russian hacktivist group has put out names of people it accuses of dissent. It has claimed four victims in the past two months. Bitdefender notes it is separate from the similarly named NoName ransomware operation.",
+   "source": "Bitdefender",
+   "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-december-2026",
+   "date": "2026-12-08T12:00:00.000Z",
+   "also": [],
+   "claim": true,
+   "by": "editor"
+  }
+ ]
+}

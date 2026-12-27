@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SixtySec cyber news</title>
+<meta name="claude:search" content="A swipeable cybersecurity news app in the style of short-news apps. Each full-screen card carries one story in 60 words or fewer with a link to its source. Readers swipe up and down through cards, swipe sideways between topics, pull down to refresh, choose topics such as data breaches, ransomware groups, hacker groups and CVEs, and save stories. Bold flat colour fields with a line illustration for each topic.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111111">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#111,#f4f4f4);--soft:light-dark(#5c5c5c,#b0b0b0);--line:light-dark(#dcdcdc,#333);--btn:light-dark(#111,#fff);--on:light-dark(#fff,#111)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+button,a{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+button{border:0;background:none;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid #1f6bff;outline-offset:2px}
+[hidden]{display:none!important}
+.breaches{--c:#ffc21a;--k:#111}.ransomware{--c:#e2231a;--k:#fff}.hackers{--c:#ff9ec0;--k:#111}.vulns{--c:#1652f0;--k:#fff}.cves{--c:#111;--k:#fff}.malware{--c:#ff7a1a;--k:#111}
+:root[data-theme=dark] .cves{--c:#2b2b2b}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cves{--c:#2b2b2b}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+header{flex:none;display:flex;align-items:center;gap:6px;padding:4px 8px 0 16px}
+header h1{font-size:21px;font-stretch:115%;font-weight:850;margin:0;flex:1;letter-spacing:-.02em}
+header h1{white-space:nowrap}@media(max-width:385px){header{padding-left:12px;gap:0}header button{padding:0 8px!important}}
+header button{padding:0 12px;font-weight:650;font-size:15px;border-radius:8px}
+header button[aria-pressed=true]{background:var(--btn);color:var(--on)}
+nav{flex:none;display:flex;gap:4px;overflow-x:auto;padding:0 12px;scrollbar-width:none;border-bottom:1px solid var(--line)}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:none;padding:0 10px;font-size:15px;color:var(--soft);border-bottom:4px solid transparent}
+nav button[aria-current=true]{color:var(--ink);font-weight:700;border-color:var(--ink)}
+</style>
+<header><h1>SixtySec</h1><button id="savedBtn" aria-pressed="false">Saved</button><button id="topicsBtn">My topics</button></header>
+<nav id="tabs" aria-label="Topics"></nav>
+<style>
+.stage{flex:1;min-height:0;position:relative;overflow:hidden}
+#pull{position:absolute;inset:0 0 auto;height:64px;display:grid;place-items:center;font-size:15px;font-weight:650;color:var(--soft)}
+main{height:100%;background:var(--bg);touch-action:pan-y;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;position:relative}
+article{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-rows:minmax(0,38fr) minmax(0,62fr)}
+.art{background:var(--c);color:var(--k);position:relative;overflow:hidden;padding:14px 16px;display:flex;flex-direction:column;justify-content:space-between;container-type:inline-size}
+.art svg{position:absolute;right:-19%;top:50%;height:112%;transform:translateY(-50%);opacity:.95}
+.art span,.art div{position:relative}
+.tag{font-weight:650;font-size:15px}
+.fig b{display:block;font-size:clamp(28px,10cqw,68px);font-weight:850;font-stretch:110%;line-height:1;letter-spacing:-.03em;max-width:56cqw;overflow-wrap:break-word}
+.fig.long b{font-size:clamp(24px,7.4cqw,44px);font-stretch:88%;letter-spacing:-.01em}
+.fig i{font-style:normal;font-weight:600;font-size:15px;display:block;margin-top:5px;max-width:50cqw}
+.txt{display:flex;flex-direction:column;padding:18px 16px 8px;overflow-y:auto}
+.txt h2{font-size:clamp(21px,5.6vw,30px);line-height:1.14;font-weight:750;letter-spacing:-.015em;margin:0 0 10px;text-wrap:balance}
+.txt p{margin:0;max-width:62ch}
+.meta{color:var(--soft);font-size:14px;margin-top:10px!important;line-height:1.45}
+.claim{color:var(--ink);font-weight:650}
+.act{margin-top:auto;padding-top:10px;display:flex;gap:8px}
+.act a,.act button{flex:1 1 0;display:grid;place-items:center;min-height:46px;border-radius:8px;border:1.5px solid var(--line);text-decoration:none;font-weight:650;font-size:15px;text-align:center;padding:0 6px}
+.act a{flex-grow:1.7;background:var(--btn);color:var(--on);border-color:var(--btn)}
+.act button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.end{display:grid;place-content:center;justify-items:center;text-align:center;padding:24px;gap:12px;height:100%;scroll-snap-align:start}
+.end h2{margin:0;font-size:30px;line-height:1.1;font-weight:800}.end p{margin:0;max-width:38ch;color:var(--soft)}
+.big{background:var(--btn);color:var(--on);border-radius:8px;padding:0 20px;font-weight:700;min-height:48px}
+#step{display:none}
+@media(min-width:700px){article{grid-template-rows:none;grid-template-columns:44fr 56fr}.art{padding:24px}.art svg{height:auto;width:112%;right:-34%;top:44%}.fig b{max-width:none}.fig i{max-width:none}
+.txt{padding:clamp(24px,5vw,72px);padding-bottom:20px;justify-content:center}.txt h2{font-size:clamp(28px,3.4vw,46px);line-height:1.06}.act{margin-top:24px;flex:none;max-width:min(520px,calc(100% - 28px))}
+#step{display:grid;position:fixed;right:14px;bottom:14px;gap:6px}#step button{width:44px;border-radius:8px;background:var(--bg);border:1.5px solid var(--line);font-size:19px}}
+@media(max-height:700px) and (max-width:699px){article{grid-template-rows:minmax(0,26fr) minmax(0,74fr)}}
+</style>
+<div class="stage"><div id="pull" aria-hidden="true"></div><main id="feed" tabindex="0" aria-label="News stories"><div class="end"><h2>Loading the latest news</h2></div></main></div>
+<div id="step"><button id="prev" aria-label="Previous story">↑</button><button id="next" aria-label="Next story">↓</button></div>
+<style>
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(520px,100%);max-width:100%;max-height:92%;margin:auto auto 0;border-radius:16px 16px 0 0;overflow-y:auto}
+dialog::backdrop{background:#000a}
+dialog form{padding:22px 16px 18px}
+dialog h2{margin:0;font-size:26px;font-weight:800;line-height:1.1}dialog p{margin:6px 0 14px;color:var(--soft);font-size:15px}
+.mix,.t{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;cursor:pointer;border-radius:10px;padding:8px 14px;margin-bottom:6px;border:1.5px solid var(--line)}
+.t span,.mix span{flex:1;font-weight:700;line-height:1.25}.t small,.mix small{display:block;font-weight:400;font-size:14px}
+.t:has(:checked){background:var(--c);color:var(--k);border-color:var(--c)}
+.mix:has(:checked){background:var(--btn);color:var(--on)}
+input[type=checkbox]{width:24px;height:24px;accent-color:#111;flex:none}
+dialog .big{width:100%;margin-top:8px}
+dialog .about{margin:14px 0 0;font-size:13px}
+#fresh{position:fixed;left:50%;top:108px;transform:translateX(-50%);background:var(--btn);color:var(--on);border-radius:22px;padding:0 20px;font-weight:700;font-size:15px;white-space:nowrap}
+@media(min-width:700px){dialog{margin:auto;border-radius:16px}}
+#toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--btn);color:var(--on);padding:10px 16px;border-radius:8px;font-size:15px;font-weight:600;max-width:90%}
+</style>
+<dialog id="topics" aria-labelledby="tt"><form method="dialog"><h2 id="tt">What do you want to follow?</h2><p>Pick one or more. My feed shows only these.</p>
+<label class="mix"><span>Everything<small>A mix of all topics</small></span><input type="checkbox" id="all"></label><div id="opts"></div>
+<button class="big" id="done">Show my feed</button>
+<p class="about">Stories come from named security news sites, CISA and public leak-site trackers. Leak-site entries are claims by criminals and are marked as claims. This product uses the NVD API but is not endorsed or certified by the NVD.</p></form></dialog>
+<button id="fresh" hidden></button><div id="toast" role="status" hidden></div>
+<script>
+{
+const NEWS_URL='news.json'; // for a packaged Android app, put the full address of your hosted news.json here
+const CATS=[['breaches','Data breaches','Who was hacked and what leaked'],['ransomware','Ransomware groups','New gangs, rebrands and their victims'],['hackers','Hacker groups','State-backed spies and hacktivists'],['vulns','New vulnerabilities','Fresh flaws in software and devices'],['cves','CVE alerts','Critical and actively exploited CVEs'],['malware','Attacks and malware','Campaigns, malware and arrests']];
+const NAME=Object.fromEntries(CATS.map(c=>[c[0],c[1]]));
+// One drawing per topic. k = card ink, c = card colour.
+const s=d=>`<svg viewBox="0 0 300 300" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${d}</svg>`,F='fill="currentColor" stroke="none"',H='fill="var(--c)" stroke="none"';
+const ART={
+breaches:s(`<ellipse cx="160" cy="62" rx="92" ry="30"/><path d="M68 62v58c0 17 41 30 92 30s92-13 92-30V62M68 120v58c0 17 41 30 92 30 14 0 27-1 39-3M68 178v58c0 17 41 30 92 30 10 0 20 0 29-2M252 120v34"/><path ${F} d="M196 178h30v30h-30zM238 200h22v22h-22zM206 226h24v24h-24zM246 240h16v16h-16zM222 264h13v13h-13z"/>`),
+ransomware:s(`<path d="M100 132V92a60 60 0 0 1 120 0v40"/><rect ${F} x="66" y="126" width="188" height="146" rx="16"/><path stroke="var(--c)" stroke-width="15" d="M184 176c-10-13-46-13-46 6 0 24 48 12 48 36 0 19-38 20-50 4M161 156v88"/>`),
+hackers:s(`<path ${F} d="M160 24c-66 0-92 62-92 122 0 26-8 54-28 74 34 24 76 36 120 36s86-12 120-36c-20-20-28-48-28-74 0-60-26-122-92-122z"/><path ${H} d="M160 72c-38 0-54 34-54 70 0 40 24 72 54 72s54-32 54-72c0-36-16-70-54-70z"/><path ${F} d="M114 132c18-10 32-8 42 6-10 16-34 18-42-6zM206 132c-18-10-32-8-42 6 10 16 34 18 42-6z"/><path stroke-width="8" d="M142 180c12 6 24 6 36 0"/>`),
+vulns:s(`<path ${F} d="M160 20 56 58v80c0 66 44 114 104 140 60-26 104-74 104-140V58z"/><path stroke="var(--c)" stroke-width="15" d="m178 14-32 74 40 34-46 52 26 34-14 78"/>`),
+cves:s(`<circle cx="160" cy="150" r="104"/><circle cx="160" cy="150" r="56"/><circle ${F} cx="160" cy="150" r="17"/><path d="M160 14v62M160 224v62M24 150h62M234 150h62"/>`),
+malware:s(`<path d="m98 118-44-30M92 164H36M104 210l-42 34M222 118l44-30M228 164h56M216 210l42 34M134 62 112 26M186 62l22-36"/><path ${F} d="M116 98a44 44 0 0 1 88 0z"/><path ${F} d="M92 112h136v66c0 50-30 88-68 88s-68-38-68-88z"/><path stroke="var(--c)" stroke-width="9" d="M160 116v146M96 164h128"/>`)};
+const $=i=>document.getElementById(i),feed=$('feed'),esc=v=>String(v??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('sixtysec.'+k))??d}catch{return d}},keep=(k,v)=>{try{localStorage.setItem('sixtysec.'+k,JSON.stringify(v))}catch{}};
+let data={stories:[],updated:null},mine=load('topics',[]).filter(c=>NAME[c]),saved=load('saved',[]),tab='mine',showSaved=false,failed=false;
+const safe=u=>/^https:\/\//.test(u)?u:'#';
+const ago=d=>{const m=Math.max(1,Math.round((Date.now()-new Date(d))/6e4));return m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':m<10080?Math.round(m/1440)+(m<2160?' day ago':' days ago'):new Date(d).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'})};
+const list=()=>showSaved?saved:data.stories.filter(x=>tab==='mine'?!mine.length||x.cats.some(c=>mine.includes(c)):x.cats.includes(tab));
+function card(x){
+  const c=tab!=='mine'&&!showSaved&&x.cats.includes(tab)?tab:x.cats.find(c=>NAME[c])||'malware',on=saved.some(y=>y.id===x.id),n=(x.also||[]).length;
+  return`<article data-id="${esc(x.id)}" aria-label="${esc(x.title)}"><div class="art ${c}">${ART[c]}<span class="tag">${NAME[c]}</span><div class="fig${String(x.fig).length>11?' long':''}"><b>${esc(x.fig)}</b><i>${esc(x.figLabel)}</i></div></div>
+<div class="txt"><h2>${esc(x.title)}</h2><p>${esc(x.text)}</p><p class="meta">${x.claim?'<span class="claim">Includes unverified claims.</span> ':''}${esc(x.source)}, ${ago(x.date)}${n?`. Also reported by ${esc(x.also.join(' and '))}`:''}</p>
+<div class="act"><a href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer">Read full story</a><button data-do="save" aria-pressed="${on}">${on?'Saved':'Save'}</button><button data-do="share">Share</button></div></div></article>`}
+let pos={};
+const key=()=>showSaved?'saved':tab,here=()=>feed.children[Math.round(feed.scrollTop/feed.clientHeight)]?.dataset.id;
+function open(t,sv=false){pos[key()]=here();tab=t;showSaved=sv;draw();const c=[...feed.children].find(x=>x.dataset.id&&x.dataset.id===pos[key()]);if(c)feed.scrollTop=c.offsetTop}
+function draw(top=true){
+  $('tabs').innerHTML=[['mine','My feed'],...CATS].map(([k,n])=>`<button data-t="${k}" aria-current="${!showSaved&&tab===k}">${n}</button>`).join('');
+  $('savedBtn').setAttribute('aria-pressed',showSaved);
+  const l=list();
+  feed.innerHTML=l.length?l.map(card).join('')+`<div class="end"><h2>${showSaved?'That’s everything you saved':'You’re all caught up'}</h2><p>${data.updated?'News last collected '+ago(data.updated)+'.':''}</p><button class="big" data-do="refresh">Check for new stories</button></div>`
+   :`<div class="end"><h2>${showSaved?'Nothing saved yet':failed?'Couldn’t load the news':data.updated?'No stories here yet':'Loading the latest news'}</h2><p>${showSaved?'Tap Save on a story to keep it here.':failed?'Check your connection and try again.':'New stories will appear after the next update.'}</p>${showSaved?'':'<button class="big" data-do="refresh">Try again</button>'}</div>`;
+  if(top)feed.scrollTop=0;
+  const cur=$('tabs').querySelector('[aria-current=true]');if(cur)$('tabs').scrollLeft=cur.offsetLeft-$('tabs').clientWidth/2+cur.clientWidth/2;
+}
+let tm;function toast(m,ms=2200){$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,ms)}
+const APP=location.hostname==='appassets.androidplatform.net'; // inside the Android app the phone fetches the news itself
+let touched=false,running=null;
+async function phoneNews(force){
+  const {collectOnDevice}=await import('./core.js');
+  const get=async u=>{const r=await fetch('/net?u='+encodeURIComponent(u),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);return r.text()};
+  const out=await collectOnDevice({news:data,state:load('state',{}),get,force});
+  report=out.report;keep('state',out.state);if(!out.ok)throw new Error('offline');return out.news}
+let report=[];
+const refresh=say=>running||=update(say).finally(()=>running=null);
+async function update(say){
+  pos={};const had=new Set(data.stories.map(x=>x.id));let next;
+  if(APP&&!data.stories.length){data=load('cache',null)||await fetch(NEWS_URL).then(r=>r.json()).catch(()=>data);data.stories.forEach(x=>had.add(x.id));draw()}
+  if(APP&&!say)toast('Checking for new stories',2e4);
+  try{if(APP)next=await phoneNews(say);else{const r=await fetch(NEWS_URL,{cache:'no-store'});if(!r.ok)throw 0;next=await r.json();if(!Array.isArray(next.stories))throw 0}failed=false;keep('cache',next)}
+  catch{failed=true;if(!data.stories.length)data=load('cache',data);if(say||APP)toast(APP?'No connection. Showing saved news.':'Couldn’t reach the news feed');if(!data.stories.length||!APP&&!say)draw();return}
+  const fresh=next.stories.filter(x=>!had.has(x.id)).length;data=next;
+  const msg=fresh?fresh+(fresh===1?' new story':' new stories'):'You’re up to date';
+  if(!had.size||say||!touched){draw();if(say||APP)toast(msg)}
+  else if(fresh){$('toast').hidden=true;$('fresh').textContent='Show '+msg;$('fresh').hidden=false}else if(APP)toast(msg)}
+$('fresh').onclick=()=>{$('fresh').hidden=true;showSaved=false;draw()};
+feed.addEventListener('scroll',()=>{if(feed.scrollTop>30)touched=true},{passive:true});
+// Android back button: close the picker, then leave Saved or a topic, then exit.
+window.onBack=()=>{if($('topics').open){$('topics').close();return true}if(showSaved||tab!=='mine'){open(showSaved?tab:'mine');return true}return false};
+const go=d=>feed.scrollTo({top:(Math.round(feed.scrollTop/feed.clientHeight)+d)*feed.clientHeight,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+addEventListener('keydown',e=>{if($('topics').open)return;const d={ArrowDown:1,PageDown:1,j:1,ArrowUp:-1,PageUp:-1,k:-1}[e.key];if(d){e.preventDefault();go(d)}else if(e.key==='ArrowRight')side(1);else if(e.key==='ArrowLeft')side(-1)});
+// Touch: sideways moves between topics, pulling down on the first story checks for news.
+const calm=matchMedia('(prefers-reduced-motion:reduce)'),ORDER=['mine',...CATS.map(c=>c[0])];
+const move=(x,y,ms=0)=>{feed.style.transition=ms&&!calm.matches?`transform ${ms}ms ease-out`:'none';feed.style.transform=x||y?`translate(${x}px,${y}px)`:''};
+const beside=d=>showSaved?(d<0?tab:null):ORDER[ORDER.indexOf(tab)+d];
+let sliding=false;
+async function side(d){
+  const to=beside(d);if(!to||sliding){if(!sliding)move(0,0,160);return}
+  sliding=true;const w=feed.clientWidth,wait=ms=>new Promise(r=>setTimeout(r,calm.matches?0:ms));
+  move(-d*w,0,150);await wait(150);open(to);move(d*w,0);feed.offsetWidth;move(0,0,190);await wait(190);move(0,0);sliding=false}
+let g=null;const LIMIT=70;
+feed.addEventListener('touchstart',e=>{const p=e.touches[0];g=e.touches.length>1||sliding?null:{x:p.clientX,y:p.clientY,t:e.timeStamp,top:feed.scrollTop<=1&&!(e.target.closest('.txt')?.scrollTop>0),way:null,d:0}},{passive:true});
+feed.addEventListener('touchmove',e=>{
+  if(!g)return;if(e.touches.length>1){if(g.way&&g.way!=='scroll')move(0,0,160);g=null;return}
+  const dx=e.touches[0].clientX-g.x,dy=e.touches[0].clientY-g.y;
+  if(!g.way){if(Math.hypot(dx,dy)<6){if(g.top&&dy>0&&e.cancelable)e.preventDefault();return}g.way=Math.abs(dx)>Math.abs(dy)*1.2?'side':g.top&&dy>0?'pull':'scroll'}
+  if(g.way==='scroll')return;if(e.cancelable)e.preventDefault();
+  if(g.way==='side'){g.d=dx;move(beside(dx<0?1:-1)?dx:dx*.2,0)}
+  else{g.d=Math.max(0,dy)*.5;move(0,Math.min(110,g.d));$('pull').textContent=g.d>=LIMIT?'Release to check for new stories':'Pull down for new stories'}
+},{passive:false});
+const drop=async(e,ok)=>{
+  const s=g;g=null;if(!s||!s.way||s.way==='scroll')return;
+  if(s.way==='side'){const quick=Math.abs(s.d)/Math.max(1,e.timeStamp-s.t)>.45&&Math.abs(s.d)>30;return ok&&(quick||Math.abs(s.d)>feed.clientWidth*.28)?side(s.d<0?1:-1):move(0,0,160)}
+  if(ok&&s.d>=LIMIT){move(0,64,160);$('pull').textContent='Checking for new stories';await refresh(true)}
+  move(0,0,200)};
+feed.addEventListener('touchend',e=>drop(e,true));feed.addEventListener('touchcancel',e=>drop(e,false));
+$('tabs').onclick=e=>{const t=e.target.dataset.t;if(t)open(t)};
+$('savedBtn').onclick=()=>{open(tab,!showSaved)};
+feed.onclick=async e=>{
+  const b=e.target.closest('[data-do]');if(!b)return;const what=b.dataset.do;
+  if(what==='refresh')return refresh(true);
+  const id=b.closest('article').dataset.id,x=data.stories.find(y=>y.id===id)||saved.find(y=>y.id===id);
+  if(what==='save'){const on=saved.some(y=>y.id===id);saved=on?saved.filter(y=>y.id!==id):[x,...saved];keep('saved',saved);b.textContent=on?'Save':'Saved';b.setAttribute('aria-pressed',!on);if(showSaved)draw(false);return}
+  const t={title:x.title,text:x.title,url:x.url};
+  if(APP){location.href='sixtysec://share?'+new URLSearchParams({t:x.title,u:x.url});return}
+  try{if(navigator.share){await navigator.share(t);return}}catch(err){if(err.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(x.title+'\n'+x.url);toast('Story and link copied')}catch{toast('Copying is blocked here')}};
+$('opts').innerHTML=CATS.map(([k,n,d])=>`<label class="t ${k}"><span>${n}<small>${d}</small></span><input type="checkbox" id="opt-${k}" value="${k}"></label>`).join('');
+const boxes=[...$('opts').querySelectorAll('input')];
+$('topicsBtn').onclick=()=>{boxes.forEach(b=>b.checked=mine.includes(b.value));$('all').checked=!mine.length;$('topics').showModal()};
+$('all').onchange=()=>{if($('all').checked)boxes.forEach(b=>b.checked=false);else $('all').checked=!boxes.some(b=>b.checked)};
+boxes.forEach(b=>b.onchange=()=>$('all').checked=!boxes.some(z=>z.checked));
+$('topics').onclick=e=>{if(e.target===$('topics'))$('topics').close()};
+$('topics').onclose=()=>{const n=boxes.filter(b=>b.checked).map(b=>b.value);const changed=n.join()!==mine.join();mine=n;keep('topics',mine);if(changed||$('topics').returnValue==='go'){tab='mine';showSaved=false;draw()}};
+$('done').value='go';
+// Look for new stories when the app is reopened after 15 minutes.
+let seen=Date.now();document.addEventListener('visibilitychange',()=>{if(document.hidden)seen=Date.now();else if(Date.now()-seen>9e5)refresh()});
+if('serviceWorker'in navigator&&/github\.io$|^localhost$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});
+draw();refresh();
+}
+</script>
+</body>
+</html>

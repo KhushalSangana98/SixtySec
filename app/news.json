@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-27T11:54:28.553Z",
+ "updated": "2026-12-27T14:06:11.584Z",
  "stories": [
+  {
+   "id": "nvd-cve-2026-160176",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160176",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-160176",
+   "text": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160176",
+   "date": "2026-12-27T13:18:01.753Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
   {
    "id": "orlando-health-confirms-artex-ai-cyberattack-behind-hospital",
    "cats": [

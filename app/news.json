@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-27T10:38:00.000Z",
+ "updated": "2026-12-27T11:37:19.054Z",
  "stories": [
+  {
+   "id": "orlando-health-confirms-artex-ai-cyberattack-behind-hospital",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Orlando",
+   "figLabel": "attack",
+   "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+   "text": "Orlando Health confirms an Artex AI attack forced hospitals to use paper records as it works to restore systems and contain the breach.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
+   "date": "2026-12-27T08:21:10.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "19-ransomware-groups-surface-in-a-single-month",
    "cats": [
@@ -16,6 +32,54 @@
    "also": [],
    "claim": true,
    "by": "editor"
+  },
+  {
+   "id": "ai-powered-cyberattacks-hit-more-than-50-chinese-payment-fir",
+   "cats": [
+    "malware"
+   ],
+   "fig": "50",
+   "figLabel": "companies",
+   "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+   "text": "AI-driven attacks hit over 50 Chinese payment firms, exploiting ERP and office systems to manipulate transfers and steal millions of yuan. More than 50 payment companies in China have been hit by AI-driven attacks. Some lost millions of yuan. Financial news outlet Caixin reported the attacks on December 26, citing several industry sources.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+   "date": "2026-12-27T00:02:40.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-160415",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160415",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-160415",
+   "text": "Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname(), executing them via execSync as the volumio user or as root.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415",
+   "date": "2026-12-26T22:18:40.837Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160414",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160414",
+   "figLabel": "severity 9.1 out of 10",
+   "title": "New critical flaw: CVE-2026-160414",
+   "text": "OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, download, and modify signer documents and change the password to take over the account.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160414",
+   "date": "2026-12-26T22:18:40.553Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
   },
   {
    "id": "two-old-linux-tcp-bugs-chained-for-remote-root",
@@ -70,6 +134,134 @@
    "by": "editor"
   },
   {
+   "id": "kali-linux-2026-4-released-with-5-new-tools-gnome-51",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Kali",
+   "figLabel": "vulnerability",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "text": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "date": "2026-12-26T14:31:40.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-160235",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160235",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-160235",
+   "text": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/* routes on direct-connection configured instances to mint API keys, publish content, upload files, and take over the site builder.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160235",
+   "date": "2026-12-26T14:19:12.953Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160227",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160227",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-160227",
+   "text": "PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowing an account email can brute-force weak TOTP reset codes, which are multiples of 4 across 21 time steps, to reset passwords and take over accounts.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160227",
+   "date": "2026-12-26T14:19:11.210Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160222",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160222",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-160222",
+   "text": "Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date from or to query parameters. Attackers can send crafted values to the HTTP export data endpoint, or the PNG plot theme parameter, to run arbitrary Python as the Kotori service user.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160222",
+   "date": "2026-12-26T14:19:10.240Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160205",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160205",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-160205",
+   "text": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path class and object introspection to escape _safe_builtins() and execute code as the demo user.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205",
+   "date": "2026-12-26T13:18:02.250Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160191",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160191",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-160191",
+   "text": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
+   "date": "2026-12-26T12:18:31.300Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160190",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160190",
+   "figLabel": "severity 9.4 out of 10",
+   "title": "New critical flaw: CVE-2026-160190",
+   "text": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190",
+   "date": "2026-12-26T12:18:31.133Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160189",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160189",
+   "figLabel": "severity 9.1 out of 10",
+   "title": "New critical flaw: CVE-2026-160189",
+   "text": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160189",
+   "date": "2026-12-26T12:18:30.337Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
    "id": "nexi-breach-exposes-payment-card-data-including-some-cvvs",
    "cats": [
     "breaches"
@@ -105,6 +297,22 @@
    "by": "editor"
   },
   {
+   "id": "attackers-exploit-coinbase-software-flaw-to-steal-85-million",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "$85 million",
+   "figLabel": "involved",
+   "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
+   "text": "Coinbase fixed a deposit-processing bug exploited by attackers to steal company funds and is now trying to recover what it lost. Coinbase confirmed on Christmas morning that attackers had exploited a software bug to steal company money. The flaw affected the way the exchange processes deposits.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
+   "date": "2026-12-25T23:24:29.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
    "id": "interpol-fraud-operation-identifies-5-760-suspects",
    "cats": [
     "malware"
@@ -119,6 +327,22 @@
    "also": [],
    "claim": false,
    "by": "editor"
+  },
+  {
+   "id": "from-the-russian-business-network-to-modern-cybercrime-empir",
+   "cats": [
+    "malware"
+   ],
+   "fig": "From",
+   "figLabel": "attack",
+   "title": "From the Russian Business Network to Modern Cybercrime Empires",
+   "text": "From the Russian Business Network to Modern Cybercrime Empires: Understanding the Organizations Behind Digital Crime The Russian Business Network (RBN) was one of the earliest examples of cybercrime operating as an organized industry.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206387/cyber-crime/from-the-russian-business-network-to-modern-cybercrime-empires.html",
+   "date": "2026-12-25T19:02:42.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
   },
   {
    "id": "university-firewall-hijacked-to-scan-wordpress-sites",
@@ -153,6 +377,39 @@
    "by": "editor"
   },
   {
+   "id": "papercut-warns-of-exploit-chains-targeting-internet-exposed-",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "PaperCut",
+   "figLabel": "vulnerability",
+   "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
+   "text": "PaperCut urges customers to disconnect internet-facing servers as it prepares security fixes for AI-assisted attacks due on December 29. PaperCut is telling customers to pull their servers off the internet before the holidays, five days before it will release the fix.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
+   "date": "2026-12-25T13:45:20.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "in-other-news-rsa-quantum-research-polish-energy-firms-hacke",
+   "cats": [
+    "vulns",
+    "malware"
+   ],
+   "fig": "Other",
+   "figLabel": "vulnerability",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "text": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "date": "2026-12-25T12:33:46.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
    "id": "lazarus-rebuilds-its-blindingcan-backdoor",
    "cats": [
     "hackers",
@@ -170,6 +427,22 @@
    ],
    "claim": false,
    "by": "editor"
+  },
+  {
+   "id": "researcher-finds-3-wolfssl-client-certificate-bypasses-all-p",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Finds",
+   "figLabel": "vulnerability",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "text": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "date": "2026-12-25T09:15:38.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
   },
   {
    "id": "iphone-flaw-let-nearby-attackers-open-airdrop-files",
@@ -208,6 +481,22 @@
    "by": "editor"
   },
   {
+   "id": "singapore-healthcare-breach-attackers-accessed-data-of-1-1-m",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "1.1 Million",
+   "figLabel": "people",
+   "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
+   "text": "Singapore’s NHG Health confirms unauthorized access to personal data of 1.1 million people, but finds no evidence of data exfiltration. NHG Health, one of Singapore’s public healthcare groups, has disclosed unauthorized access to its customer relationship management (CRM) system that affected the personal information of approximately 1.1 million people.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
+   "date": "2026-12-25T01:45:20.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
    "id": "singapore-s-nhg-health-discloses-patient-data-breach",
    "cats": [
     "breaches"
@@ -224,6 +513,70 @@
    ],
    "claim": false,
    "by": "editor"
+  },
+  {
+   "id": "papercut-warns-of-active-exploitation-of-multiple-unpatched-",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "PaperCut",
+   "figLabel": "vulnerability",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "text": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "date": "2026-12-24T16:02:30.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "pentagon-turns-to-private-sector-to-bolster-offensive-cyber-",
+   "cats": [
+    "hackers"
+   ],
+   "fig": "Pentagon",
+   "figLabel": "hacker activity",
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "text": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+   "source": "The Record",
+   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "date": "2026-12-24T15:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "hackers-plant-card-skimming-loaders-on-300-payment-pages-inc",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Plant",
+   "figLabel": "attack",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "text": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "date": "2026-12-24T14:09:37.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83",
+   "cats": [
+    "malware"
+   ],
+   "fig": "ThreatsDay",
+   "figLabel": "attack",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "text": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "date": "2026-12-24T14:06:20.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
   },
   {
    "id": "kfc-japan-warns-app-users-after-cloud-vendor-is-hacked",
@@ -263,6 +616,38 @@
    "by": "editor"
   },
   {
+   "id": "cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Orders",
+   "figLabel": "vulnerability",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "text": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "date": "2026-12-24T12:34:14.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "three-movable-type-vulnerabilities-exploited-in-attacks",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Movable",
+   "figLabel": "vulnerability",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "text": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "date": "2026-12-24T12:25:47.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
    "id": "zero-day-used-to-breach-scylladb-cloud",
    "cats": [
     "breaches"
@@ -290,7 +675,9 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
    "date": "2026-12-24T10:50:00.000Z",
-   "also": [],
+   "also": [
+    "The Hacker News"
+   ],
    "claim": false,
    "by": "editor"
   },
@@ -306,9 +693,75 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
    "date": "2026-12-24T09:49:00.000Z",
-   "also": [],
+   "also": [
+    "The Hacker News"
+   ],
    "claim": false,
    "by": "editor"
+  },
+  {
+   "id": "researchers-uncover-40-hugging-face-repositories-used-to-tes",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Uncover",
+   "figLabel": "attack",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "text": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "date": "2026-12-24T09:24:19.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "attackers-exploit-3-critical-trellix-hx-flaws-including-a-cv",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Exploit",
+   "figLabel": "vulnerability",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "text": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "date": "2026-12-24T09:24:16.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "open-source-projects-fix-21-000-issues-reported-by-anthropic",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Open",
+   "figLabel": "vulnerability",
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "text": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "date": "2026-12-24T06:29:15.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "moneygram-agrees-to-5-million-settlement-after-2024-cyberatt",
+   "cats": [
+    "malware"
+   ],
+   "fig": "$5 million",
+   "figLabel": "involved",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "text": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "source": "The Record",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "date": "2026-12-23T21:25:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
   },
   {
    "id": "casio-customer-records-exposed-through-yotpo-hack",
@@ -327,6 +780,22 @@
    "by": "editor"
   },
   {
+   "id": "australian-agencies-pause-online-services-over-holidays-to-t",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Australian",
+   "figLabel": "attack",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "text": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "date": "2026-12-23T20:19:22.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
    "id": "omaha-confirms-ransomware-attack-and-data-theft",
    "cats": [
     "ransomware",
@@ -342,6 +811,22 @@
    "also": [],
    "claim": false,
    "by": "editor"
+  },
+  {
+   "id": "anthropic-says-open-source-maintainers-patched-21-337-flaws-",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Anthropic",
+   "figLabel": "vulnerability",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "text": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "date": "2026-12-23T19:36:16.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
   },
   {
    "id": "web-standards-body-w3c-resets-every-password-after-hack",
@@ -378,6 +863,23 @@
    "by": "editor"
   },
   {
+   "id": "kev-cve-2026-156442",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-156442",
+   "figLabel": "Quantum CatDV",
+   "title": "Attackers are exploiting a CatDV flaw",
+   "text": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. US federal agencies must act by 2026-12-26.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "date": "2026-12-23T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
    "id": "catdv-bug-lets-strangers-create-admin-accounts",
    "cats": [
     "cves"
@@ -390,10 +892,43 @@
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "date": "2026-12-23T17:59:00.000Z",
    "also": [
-    "SecurityWeek"
+    "SecurityWeek",
+    "The Hacker News"
    ],
    "claim": false,
    "by": "editor"
+  },
+  {
+   "id": "digicert-barnes-noble-sites-compromised-to-steal-credit-card",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "DigiCert",
+   "figLabel": "data breach",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "text": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "date": "2026-12-23T17:40:49.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "new-wa-sync-malware-steals-whatsapp-web-sessions-browser-coo",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Sync",
+   "figLabel": "attack",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "text": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "date": "2026-12-23T16:50:51.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
   },
   {
    "id": "fidelity-s-uk-arm-joins-run-of-investment-platform-breaches",
@@ -412,6 +947,70 @@
    "by": "editor"
   },
   {
+   "id": "grafana-patches-critical-sql-expressions-flaw-that-could-let",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Grafana",
+   "figLabel": "vulnerability",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "text": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "date": "2026-12-23T15:43:25.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "attacker-uses-ai-to-hijack-five-gaming-and-software-download",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Uses",
+   "figLabel": "attack",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "text": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "date": "2026-12-23T15:29:06.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "infratrust-warns-of-exploited-network-device-flaws-ai-powere",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "InfraTrust",
+   "figLabel": "vulnerability",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "text": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "date": "2026-12-23T15:00:10.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "game-marketplace-itch-io-discloses-data-breach-affecting-ear",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Game",
+   "figLabel": "data breach",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "text": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "date": "2026-12-23T13:54:39.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
    "id": "ai-assisted-hackers-go-after-aerospace-and-defence",
    "cats": [
     "hackers"
@@ -428,6 +1027,54 @@
    "by": "editor"
   },
   {
+   "id": "dnssec-flaw-let-attackers-trick-major-dns-resolvers-into-aut",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "DNSSEC",
+   "figLabel": "vulnerability",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "text": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "date": "2026-12-23T12:56:04.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "548-linux-kernel-cves-land-in-one-day-led-by-14-year-old-loc",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Linux",
+   "figLabel": "vulnerability",
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "text": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "date": "2026-12-23T12:16:48.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "redis-confirms-stolen-credentials-were-used-to-gain-unauthor",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Redis",
+   "figLabel": "data breach",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "text": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "date": "2026-12-23T12:09:21.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
    "id": "survey-vendor-hack-puts-sompo-records-at-risk",
    "cats": [
     "breaches"
@@ -442,6 +1089,71 @@
    "also": [],
    "claim": false,
    "by": "editor"
+  },
+  {
+   "id": "hackers-deploy-darksword-on-news-sites-to-steal-iphone-passw",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Deploy",
+   "figLabel": "attack",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "text": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "date": "2026-12-23T11:41:17.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Calls",
+   "figLabel": "vulnerability",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "text": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "date": "2026-12-23T09:22:29.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "voya-financial-discloses-data-breach-impacting-thousands",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Voya",
+   "figLabel": "data breach",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "text": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "date": "2026-12-23T09:15:10.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "hackers-behind-ivanti-breach-signed-in-to-microsoft-tenants-",
+   "cats": [
+    "breaches",
+    "malware"
+   ],
+   "fig": "Behind",
+   "figLabel": "data breach",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "text": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "date": "2026-12-23T08:06:55.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
   },
   {
    "id": "servicenow-flaw-used-in-attacks",
@@ -476,6 +1188,249 @@
    "also": [],
    "claim": false,
    "by": "editor"
+  },
+  {
+   "id": "hacker-breaches-w3c-via-critical-html-validator-flaw-steals-",
+   "cats": [
+    "breaches",
+    "vulns"
+   ],
+   "fig": "Breaches",
+   "figLabel": "data breach",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "text": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "date": "2026-12-22T17:42:41.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "new-demon-cookies-phishing-kit-enables-microsoft-365-account",
+   "cats": [
+    "malware"
+   ],
+   "fig": "365",
+   "figLabel": "accounts",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "text": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "date": "2026-12-22T17:31:20.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "hackers-abuse-pymilvus-release-pipeline-to-target-cloud-and-",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Abuse",
+   "figLabel": "attack",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "text": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "date": "2026-12-22T14:53:38.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "tophant-s-mopmonk-security-llm-lifts-deepseek-score-by-58-on",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Tophants",
+   "figLabel": "vulnerability",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "text": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "date": "2026-12-22T12:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "openwrt-patches-13-year-old-router-web-interface-flaw-that-c",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "OpenWrt",
+   "figLabel": "vulnerability",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "text": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "date": "2026-12-22T08:51:20.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "u-s-unseals-shinyhunters-indictment-over-alleged-hacks-of-mo",
+   "cats": [
+    "hackers",
+    "malware"
+   ],
+   "fig": "60",
+   "figLabel": "companies",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "text": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "date": "2026-12-22T07:33:08.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "apple-patches-iphone-zero-day-vulnerability-suspected-of-exp",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Apple",
+   "figLabel": "vulnerability",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "text": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "date": "2026-12-22T02:39:40.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "clickdimensions-takes-platform-offline-as-hackers-abuse-app-",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Takes",
+   "figLabel": "attack",
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "text": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "date": "2026-12-22T02:26:28.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "shinyhunters-suspect-accused-of-plotting-to-kill-former-goog",
+   "cats": [
+    "hackers"
+   ],
+   "fig": "ShinyHunters",
+   "figLabel": "hacker activity",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "text": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "date": "2026-12-21T18:33:29.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "researcher-chains-rcs-attachment-flaw-to-zero-click-code-exe",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Chains",
+   "figLabel": "vulnerability",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "text": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "date": "2026-12-21T18:09:44.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "suspected-silver-fox-hackers-target-belarus-with-valleyrat-i",
+   "cats": [
+    "hackers",
+    "malware"
+   ],
+   "fig": "Suspected",
+   "figLabel": "hacker activity",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "text": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "date": "2026-12-21T17:56:57.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "recap-wechat-0-click-microsoft-365-spoofing-redis-hack-ai-pa",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Recap",
+   "figLabel": "attack",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "text": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "date": "2026-12-21T15:10:41.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "over-9-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Agent",
+   "figLabel": "attack",
+   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "text": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "date": "2026-12-21T12:29:54.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "attackers-run-malicious-code-in-gemini-cli-and-other-builds-",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Run",
+   "figLabel": "attack",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "text": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "date": "2026-12-21T12:21:36.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "investment-scam-spreads-android-rooting-and-ios-malware-targ",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Investment",
+   "figLabel": "attack",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "text": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "date": "2026-12-21T11:30:25.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
   },
   {
    "id": "nemesiis-one-web-request-can-hijack-windows-servers",

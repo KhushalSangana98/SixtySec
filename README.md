@@ -1,55 +1,138 @@
-# SixtySec: cybersecurity news in 60 words
+<p align="center">
+  <a href="https://khushalsangana98.github.io/SixtySec/"><img src="docs/banner.png" alt="SixtySec: cybersecurity news in 60 words" width="100%"></a>
+</p>
 
-One story per screen. Swipe up and down for stories, left and right for topics, and pull down on the first story to check for news. Readers can also pick topics, save, share and open the original source.
+<p align="center">
+  <a href="https://github.com/KhushalSangana98/SixtySec/actions/workflows/news.yml"><img src="https://github.com/KhushalSangana98/SixtySec/actions/workflows/news.yml/badge.svg" alt="News update status"></a>
+  <img src="https://img.shields.io/badge/Android-8%2B-e2231a" alt="Android 8 or newer">
+  <img src="https://img.shields.io/badge/stories-60_words_max-ffc21a" alt="60 words maximum">
+  <img src="https://img.shields.io/badge/JavaScript-no_framework-1652f0" alt="JavaScript, no framework">
+</p>
 
-## Put it online free (about 10 minutes)
+<h3 align="center"><a href="https://khushalsangana98.github.io/SixtySec/">Open the live app</a></h3>
 
-1. Create a new **public** GitHub repository, for example `sixtysec`. Upload everything in this folder, including the hidden `.github` folder.
-2. In the repository, open **Settings > Pages** and set **Source** to **GitHub Actions**.
-3. Open **Actions > Update news and publish app > Run workflow**.
-4. Your app is at `https://YOUR-NAME.github.io/sixtysec/`. On Android, open it in Chrome and choose **Add to Home screen**.
+Security news moves fast, and reading ten sites a day is a job in itself. SixtySec puts it on one card per story: what happened, who is affected and where to read more. Swipe, and you're on to the next one.
 
-The news then refreshes about every 30 minutes. GitHub can delay scheduled runs when it is busy.
+## See it in action
 
-If your upload skipped `.github`, use **Add file > Create new file**, name it `.github/workflows/news.yml` and paste the contents in.
+<img src="docs/demo.gif" alt="Swiping between stories and topics" width="270" align="right">
 
-## Android app
+- **Swipe up or down** for the next story
+- **Swipe left or right** to change topic
+- **Pull down** on the first story to check for news
+- **Pick your topics** and see only those in My feed
+- **Save** stories and read them offline
+- **Share** a story, or open the original source
+- **Light and dark mode**, following your device
+- **No account, no ads, no analytics**
 
-`SixtySec.apk` works by itself and does not need GitHub. The phone fetches the feeds each time the app opens, or when it is reopened after 15 minutes. The CISA, NVD and ransomware lists are fetched at most every 6 hours to save data, or every 30 minutes if you pull down to refresh.
+Claims made by criminals on leak sites are marked **"Includes unverified claims"**, because a listing is not proof of a breach.
 
-- Needs Android 8 or newer. If the colours look wrong, update **Android System WebView** in the Play Store.
-- To rebuild: `android/build.sh` (Ubuntu or Debian, setup is at the top of the file). Raise `versionCode` in `AndroidManifest.xml` each time.
-- To install an update over the old app, it must be signed with the same key. Put your saved `signing` folder inside `android/` before building. **Never upload that folder to GitHub.**
-- If you add a news site to `FEEDS`, also add its host to `HOSTS` in `Net.java`.
+<br clear="right">
 
-## Run it on your computer
+## Six topics
 
-    npm install
-    npm run collect
-    npm start
+<img src="docs/screens.png" alt="Vulnerabilities, CVE alerts, the topic picker and dark mode" width="100%">
 
-Then open http://localhost:5173. `npm test` runs the collector's tests.
-
-## Where the news comes from
-
-| Topic | Source |
+| Topic | What you get |
 |---|---|
-| News, breaches, hacker groups | The Hacker News, BleepingComputer, SecurityWeek, The Record, Security Affairs |
-| Exploited CVEs | CISA Known Exploited Vulnerabilities list |
-| New critical CVEs | NVD, top 10 scored in the last day |
-| New ransomware groups | Ransomware.live |
+| Data breaches | Who was hacked and what leaked |
+| Ransomware groups | New gangs, rebrands and their victims |
+| Hacker groups | State-backed spies and hacktivists |
+| New vulnerabilities | Fresh flaws in software and devices |
+| CVE alerts | Critical and actively exploited CVEs |
+| Attacks and malware | Campaigns, malware and arrests |
 
-Only these sources can appear. Edit `FEEDS` in `app/core.js` to change the sites, and `RULES` to change how stories are sorted. If one source is down, the others still update.
-The first run learns the ransomware group names that already exist. Cards for new ones start after that.
+## How it works
 
-## Optional keys (Settings > Secrets and variables > Actions)
+```mermaid
+flowchart LR
+  A[5 security news sites] --> C
+  B[CISA KEV and NVD] --> C
+  R[Ransomware.live] --> C
+  C[Collect] --> D[Sort by topic]
+  D --> E[Merge duplicates]
+  E --> F[Trim to 60 words]
+  F --> G[Website, about every 30 min]
+  F --> H[Android app, when opened]
+```
 
-- `ANTHROPIC_API_KEY`: writes an original summary of each story from the text in its feed. This costs money per story. A summary is rejected if it has a number that is not in the source, or runs past 60 words. Without a key, cards show a shortened version of the site's own feed text.
-- `NVD_API_KEY`: free from NVD, gives a higher request limit.
+The website and the Android app share the same collector code in [`app/core.js`](app/core.js). GitHub Actions runs it for the website. The Android app runs it on the phone, so it needs no server.
 
-## Before a public or paid launch
+### Sources
 
-- Check each source's terms on reusing feed text and on commercial use, including Ransomware.live.
-- Use original summaries rather than the sites' own feed text.
-- Check that the name SixtySec is free to use.
-- Topic sorting is done with keyword rules, so expect an occasional story in the wrong topic.
+| Source | Used for |
+|---|---|
+| The Hacker News, BleepingComputer, SecurityWeek, The Record, Security Affairs | News, breaches and hacker groups |
+| CISA Known Exploited Vulnerabilities | CVEs under active attack |
+| NVD | The 10 highest-scored critical CVEs from the last day |
+| Ransomware.live | Newly tracked ransomware names |
+
+If one source is down, the others still update.
+
+### Built with security in mind
+
+- **Fixed source list:** only the sources above can add stories automatically.
+- **Locked-down network access:** the Android app can fetch only from approved hosts, over HTTPS, and checks this again after every redirect.
+- **Feeds are treated as untrusted:** markup is stripped, text is escaped before display, and only HTTPS links are accepted.
+- **Summaries are checked:** an optional AI summary is rejected if it contains a number that isn't in the source.
+
+## Run it yourself
+
+```bash
+git clone https://github.com/KhushalSangana98/SixtySec.git
+cd SixtySec
+npm install
+npm run collect   # get the latest news
+npm start         # open http://localhost:5173
+npm test          # run the collector tests
+```
+
+<details>
+<summary><b>Host your own copy on GitHub Pages</b></summary>
+
+1. Fork this repository and enable workflows in the **Actions** tab.
+2. Set **Settings > Pages > Source** to **GitHub Actions**.
+3. Run **Actions > Update news and publish app**.
+
+Optional secrets, under **Settings > Secrets and variables > Actions**:
+
+- `ANTHROPIC_API_KEY` writes an original summary of each story. This costs money per story. Without it, cards show a shortened version of the site's own feed text.
+- `NVD_API_KEY` is free and gives a higher request limit.
+
+</details>
+
+<details>
+<summary><b>Build the Android app</b></summary>
+
+On Ubuntu or Debian, install the tools listed at the top of [`android/build.sh`](android/build.sh), then run:
+
+```bash
+android/build.sh
+```
+
+- Raise `versionCode` in `android/AndroidManifest.xml` for each new version.
+- Updates must be signed with the same key. The build creates one in `android/signing/`. Back it up, and never commit it.
+- If you add a site to `FEEDS` in `app/core.js`, add its host to `HOSTS` in `Net.java` too.
+- If colours look wrong on a phone, update **Android System WebView** in the Play Store.
+
+</details>
+
+<details>
+<summary><b>Project layout</b></summary>
+
+```
+app/         The app: page, shared collector code and latest news
+collector/   Runs the collector on GitHub, plus its tests
+android/     Android app and build script
+docs/        Images for this page
+.github/     The scheduled update
+```
+
+</details>
+
+## Good to know
+
+- Topics are sorted by keyword rules, so a story can occasionally land in the wrong place.
+- Stories belong to their publishers. Every card names its source and links to it.
+- This product uses the NVD API but is not endorsed or certified by the NVD.

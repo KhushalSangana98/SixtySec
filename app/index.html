@@ -113,7 +113,7 @@ const ago=d=>{const m=Math.max(1,Math.round((Date.now()-new Date(d))/6e4));retur
 const list=()=>showSaved?saved:data.stories.filter(x=>tab==='mine'?!mine.length||x.cats.some(c=>mine.includes(c)):x.cats.includes(tab));
 function card(x){
   const c=tab!=='mine'&&!showSaved&&x.cats.includes(tab)?tab:x.cats.find(c=>NAME[c])||'malware',on=saved.some(y=>y.id===x.id),n=(x.also||[]).length;
-  return`<article data-id="${esc(x.id)}" aria-label="${esc(x.title)}"><div class="art ${c}">${ART[c]}<span class="tag">${NAME[c]}</span><div class="fig${String(x.fig).length>11?' long':''}"><b>${esc(x.fig)}</b><i>${esc(x.figLabel)}</i></div></div>
+  return`<article data-id="${esc(x.id)}" aria-label="${esc(x.title)}"><div class="art ${c}">${ART[c]}<span class="tag">${NAME[c]}</span><div class="fig${String(x.fig).length>8?' long':''}"><b>${esc(x.fig)}</b><i>${esc(x.figLabel)}</i></div></div>
 <div class="txt"><h2>${esc(x.title)}</h2><p>${esc(x.text)}</p><p class="meta">${x.claim?'<span class="claim">Includes unverified claims.</span> ':''}${esc(x.source)}, ${ago(x.date)}${n?`. Also reported by ${esc(x.also.join(' and '))}`:''}</p>
 <div class="act"><a href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer">Read full story</a><button data-do="save" aria-pressed="${on}">${on?'Saved':'Save'}</button><button data-do="share">Share</button></div></div></article>`}
 let pos={};

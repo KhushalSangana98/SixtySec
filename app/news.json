@@ -1,12 +1,320 @@
 {
- "updated": "2026-12-28T11:10:28.218Z",
+ "updated": "2026-12-28T21:40:07.271Z",
  "stories": [
+  {
+   "id": "group-atlas",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "Atlas",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: Atlas",
+   "text": "Atlas has been added to a public tracker of ransomware groups. The group deliveres extortion notes via teams and communicates on Tox. the operation appears focused on data exfiltration and extortion rather than file encryption. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/atlas",
+   "date": "2026-12-28T21:40:07.271Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "HaloPSA",
+   "figLabel": "vulnerability",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "text": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "date": "2026-12-28T19:59:35.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "university-of-arizona-delays-classes-after-cyberattack",
+   "cats": [
+    "malware"
+   ],
+   "fig": "University",
+   "figLabel": "attack",
+   "title": "University of Arizona delays classes after cyberattack",
+   "text": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+   "source": "The Record",
+   "url": "https://therecord.media/arizona-cyberattack-university-ai",
+   "date": "2026-12-28T19:15:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "cyberattack-disrupts-access-to-hundreds-of-scientific-journa",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Attack",
+   "figLabel": "attack",
+   "title": "Cyberattack disrupts access to hundreds of scientific journals",
+   "text": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+   "date": "2026-12-28T18:59:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "kev-cve-2026-152654",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-152654",
+   "figLabel": "SonicWall SMA1000 Appliances",
+   "title": "Attackers are exploiting a SMA1000 Appliances flaw",
+   "text": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. US federal agencies must act by 2026-12-31.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "date": "2026-12-28T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2026-139968",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-139968",
+   "figLabel": "Six Apart Movable Type",
+   "title": "Attackers are exploiting a Movable Type flaw",
+   "text": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code. US federal agencies must act by 2026-12-31.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "date": "2026-12-28T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2026-155261",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-155261",
+   "figLabel": "Rocket Software Rocket Terminal Emulator",
+   "title": "Attackers are exploiting a Rocket Terminal Emulator flaw",
+   "text": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts. US federal agencies must act by 2026-12-31.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "date": "2026-12-28T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160960",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160960",
+   "figLabel": "severity 9.1 out of 10",
+   "title": "New critical flaw: CVE-2026-160960",
+   "text": "TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() that allows remote attackers to delete directories via the translation_id URL segment. Attackers using the API token embedded in the unauthenticated index page can send '..' to delete the job and glossary databases, or Windows paths to delete writable directories.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160960",
+   "date": "2026-12-28T17:25:13.593Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160954",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160954",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-160954",
+   "text": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key. Attackers can send a crafted authentication cookie processed by SOGoSession valueForSessionKey: to read or modify the SOGo database and authenticate as existing users.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160954",
+   "date": "2026-12-28T17:25:11.970Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "cyberattack-targets-hamburg-hacker-conference-sends-fake-sec",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Attack",
+   "figLabel": "attack",
+   "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+   "text": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+   "date": "2026-12-28T17:15:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breac",
+   "cats": [
+    "breaches",
+    "malware"
+   ],
+   "fig": "Round-up",
+   "figLabel": "data breach",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "text": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages?",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "date": "2026-12-28T17:00:39.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "react2shell-attacker-steals-litellm-master-key-creates-virtu",
+   "cats": [
+    "hackers"
+   ],
+   "fig": "$1 Million",
+   "figLabel": "involved",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "text": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "date": "2026-12-28T16:27:40.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "hackers-backdoor-9-adalflow-releases-on-pypi-with-stealer-th",
+   "cats": [
+    "malware"
+   ],
+   "fig": "AdalFlow",
+   "figLabel": "attack",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "text": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "date": "2026-12-28T16:09:24.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "cryraster-hides-64-mb-windows-installer-for-crybound-rat-in-",
+   "cats": [
+    "malware"
+   ],
+   "fig": "CryRaster",
+   "figLabel": "attack",
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "text": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "date": "2026-12-28T16:04:50.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "mistral-ai-discloses-breach-asks-users-to-rotate-credentials",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Mistral",
+   "figLabel": "data breach",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "text": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "date": "2026-12-28T15:45:22.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "the-hidden-links-between-dataflow-security-mossad-veterans-a",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Dataflow",
+   "figLabel": "vulnerability",
+   "title": "The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry",
+   "text": "Italian-founded hacking firm Dataflow Security has built close ties to Israeli intelligence, raising questions about exploit sales and oversight. Dataflow Security, an Italian cyberweapons company founded by Luca Todesco in 2019, has become an important player in Israel’s offensive cyber industry.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206739/intelligence/the-hidden-links-between-dataflow-mossad-veterans-and-israels-cyber-industry.html",
+   "date": "2026-12-28T15:07:53.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "french-law-firm-whose-clients-include-telegram-s-durov-confi",
+   "cats": [
+    "malware"
+   ],
+   "fig": "French",
+   "figLabel": "attack",
+   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "text": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+   "source": "The Record",
+   "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+   "date": "2026-12-28T14:45:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "academic-publishing-giant-springer-nature-hit-by-cyberattack",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Springer",
+   "figLabel": "attack",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "text": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "date": "2026-12-28T12:23:41.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "mistral-ai-discloses-security-breach-affecting-vibe-users",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Mistral",
+   "figLabel": "data breach",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "text": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "date": "2026-12-28T12:15:22.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "uk-telecommunications-company-vodafone-says-digital-business",
    "cats": [
     "malware"
    ],
-   "fig": "Company",
+   "fig": "Attack",
    "figLabel": "attack",
    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
    "text": "The company said “limited information” about some customers was accessed and that affected users were told by email.",
@@ -38,14 +346,16 @@
    "cats": [
     "breaches"
    ],
-   "fig": "Blackboard",
+   "fig": "Breach",
    "figLabel": "data breach",
    "title": "Blackboard Breach Triggers Global Learning Platform Outage",
    "text": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.",
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
    "date": "2026-12-28T09:04:53.000Z",
-   "also": [],
+   "also": [
+    "BleepingComputer"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -70,7 +380,7 @@
    "cats": [
     "breaches"
    ],
-   "fig": "Dutch",
+   "fig": "Breach",
    "figLabel": "data breach",
    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
    "text": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.",

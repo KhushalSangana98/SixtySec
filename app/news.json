@@ -1,6 +1,214 @@
 {
- "updated": "2026-12-28T02:45:49.174Z",
+ "updated": "2026-12-28T11:10:28.218Z",
  "stories": [
+  {
+   "id": "uk-telecommunications-company-vodafone-says-digital-business",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Company",
+   "figLabel": "attack",
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "text": "The company said “limited information” about some customers was accessed and that affected users were told by email.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "date": "2026-12-28T09:57:23.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-ag",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Attack",
+   "figLabel": "attack",
+   "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions",
+   "text": "AI-powered attacks raise risks for banks, exposing weaknesses in digital services, payment systems and customer data. The latest cybersecurity incidents involving Bank of Cyprus and India’s Axis Bank highlight the growing pressure on the financial sector. Banks face attacks that can disrupt digital services, expose customer information and threaten payment operations.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html",
+   "date": "2026-12-28T09:51:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "blackboard-breach-triggers-global-learning-platform-outage",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Blackboard",
+   "figLabel": "data breach",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "text": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "date": "2026-12-28T09:04:53.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-mal",
+   "cats": [
+    "malware"
+   ],
+   "fig": "EZTV",
+   "figLabel": "attack",
+   "title": "EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware",
+   "text": "Hackers compromised torrent site EZTV, replacing download links with Windows malware that’s barely detected by antivirus tools. If you use EZTV to download TV shows, you should check your downloads folder. The popular BitTorrent site, known to users for nearly 20 years, has been hacked.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html",
+   "date": "2026-12-28T08:19:09.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-ov",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Dutch",
+   "figLabel": "data breach",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "text": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "date": "2026-12-28T07:50:08.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "PaperCut",
+   "figLabel": "vulnerability",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "text": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "date": "2026-12-28T07:27:09.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "critical-cacti-flaw-lets-attackers-create-admin-accounts-wit",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Cacti",
+   "figLabel": "vulnerability",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "text": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "date": "2026-12-28T05:46:55.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "canadian-telecom-giant-rogers-discloses-second-data-breach-o",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Canadian",
+   "figLabel": "data breach",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "text": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "date": "2026-12-28T05:41:08.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-cu",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Mistral",
+   "figLabel": "data breach",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "text": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "date": "2026-12-28T04:34:56.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "critical-apache-activemq-flaw-allows-unauthenticated-rce-on-",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "ActiveMQ",
+   "figLabel": "vulnerability",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "text": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "date": "2026-12-28T04:16:20.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "halo-takes-its-entire-hosted-psa-platform-offline-after-a-no",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "PSA",
+   "figLabel": "vulnerability",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "text": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "date": "2026-12-28T03:49:24.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-160487",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160487",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-160487",
+   "text": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160487",
+   "date": "2026-12-28T03:18:03.160Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "vim-flaw-can-run-commands-when-users-open-a-text-file-despit",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Vim",
+   "figLabel": "vulnerability",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "text": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "date": "2026-12-28T03:04:29.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "nvd-cve-2026-160651",
    "cats": [
@@ -677,7 +885,9 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
    "date": "2026-12-25T22:10:00.000Z",
-   "also": [],
+   "also": [
+    "Security Affairs"
+   ],
    "claim": false,
    "by": "editor"
   },

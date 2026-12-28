@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-27T22:50:27.527Z",
+ "updated": "2026-12-28T02:45:49.174Z",
  "stories": [
+  {
+   "id": "nvd-cve-2026-160651",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160651",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-160651",
+   "text": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+   "date": "2026-12-28T02:19:19.840Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-160325",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160325",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-160325",
+   "text": "A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the function services.wordpress.activatePlugin/services.wordpress.createUser/services.wordpress.optionAdd/services.wordpress.installPlugin of the component tRPC Procedures. Such manipulation of the argument name/roles/display_name/value leads to os command injection. It is possible to launch the attack remotely. The exploit is publicly available and might be used. Upgrading to version 2.32.2 is capable of addressing this issue.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160325",
+   "date": "2026-12-27T23:18:03.283Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
   {
    "id": "group-wasp",
    "cats": [

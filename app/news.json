@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-28T21:40:07.271Z",
+ "updated": "2026-12-29T04:11:16.162Z",
  "stories": [
+  {
+   "id": "mailcow-warns-of-attacks-targeting-sogo-flaw-that-can-expose",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "SOGo",
+   "figLabel": "vulnerability",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "text": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "date": "2026-12-29T03:01:25.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-161356",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-161356",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-161356",
+   "text": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for accounts without two-factor authentication.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356",
+   "date": "2026-12-29T02:25:34.437Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-161347",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-161347",
+   "figLabel": "severity 9.1 out of 10",
+   "title": "New critical flaw: CVE-2026-161347",
+   "text": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to take over accounts.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347",
+   "date": "2026-12-29T02:25:32.563Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "japan-suspends-some-online-services-after-my-number-portal-b",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "300,000",
+   "figLabel": "people",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "text": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "date": "2026-12-28T22:51:08.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-160777",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-160777",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-160777",
+   "text": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "date": "2026-12-28T22:19:27.153Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
   {
    "id": "group-atlas",
    "cats": [
@@ -298,7 +378,7 @@
    "cats": [
     "breaches"
    ],
-   "fig": "Mistral",
+   "fig": "Vibe",
    "figLabel": "data breach",
    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
    "text": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.",

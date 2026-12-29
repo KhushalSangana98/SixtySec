@@ -1,6 +1,302 @@
 {
- "updated": "2026-12-29T12:59:09.930Z",
+ "updated": "2026-12-29T20:43:37.327Z",
  "stories": [
+  {
+   "id": "nvd-cve-2026-162078",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162078",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-162078",
+   "text": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment names. Attackers can email a helpdesk mailbox with an attachment filename containing ../ sequences to write a PHP file into the web root for remote code execution.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162078",
+   "date": "2026-12-29T19:25:56.797Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-162065",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162065",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-162065",
+   "text": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attackers can call the /api/v1/sandboxes routes to manage sandboxes, transfer files, and execute arbitrary commands via the exec endpoint.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162065",
+   "date": "2026-12-29T19:25:53.527Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-162051",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162051",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-162051",
+   "text": "NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role can call aiWorkflowTasks:create with updateAssociationValues set to users and users.roles to grant themselves admin, or read and modify other users' AI workflow tasks.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162051",
+   "date": "2026-12-29T19:25:50.030Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
+   "cats": [
+    "vulns",
+    "malware"
+   ],
+   "fig": "ByteDance",
+   "figLabel": "vulnerability",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "text": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "date": "2026-12-29T19:17:32.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-161499",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-161499",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-161499",
+   "text": "A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_url results in os command injection. The attack can be launched remotely. The exploit is now public and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161499",
+   "date": "2026-12-29T18:19:19.600Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2026-161211",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-161211",
+   "figLabel": "Validator Nu.Validator",
+   "title": "Attackers are exploiting a Nu.Validator flaw",
+   "text": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service. US federal agencies must act by 2027-01-01.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "date": "2026-12-29T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2026-52728",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-52728",
+   "figLabel": "pluginsGLPI GenericObject",
+   "title": "Attackers are exploiting a GenericObject flaw",
+   "text": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "date": "2026-12-29T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2020-15175",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2020-15175",
+   "figLabel": "GLPI Project / Teclib GLPI",
+   "title": "Attackers are exploiting a GLPI flaw",
+   "text": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials. US federal agencies must act by 2027-01-01.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "date": "2026-12-29T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2026-149358",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-149358",
+   "figLabel": "CAREL boss Supervisors",
+   "title": "Attackers are exploiting a boss Supervisors flaw",
+   "text": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "date": "2026-12-29T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-162000",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162000",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-162000",
+   "text": "upload-server-1 through 3.0.0 contains a missing authentication vulnerability in backend/application.ts that leaves the /api/command-executor and /api/log-watcher REST and WebSocket endpoints unprotected by express-basic-auth. Unauthenticated remote attackers can execute registered commands and read log files, and with --admin enabled can register arbitrary shell commands for remote code execution.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162000",
+   "date": "2026-12-29T17:19:44.927Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "two-vienna-students-hacked-a-starlink-dish-netting-100-000-s",
+   "cats": [
+    "malware"
+   ],
+   "fig": "$100,000",
+   "figLabel": "involved",
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "text": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+   "source": "The Record",
+   "url": "https://therecord.media/starlink-hack-vienna-students",
+   "date": "2026-12-29T16:45:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "wyoming-declares-state-of-emergency-after-flood-of-cyberatta",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Wyoming",
+   "figLabel": "attack",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "text": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "date": "2026-12-29T16:32:43.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "google-confirms-hackers-stole-gemini-4-ai-model-code-in-chri",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Gemini",
+   "figLabel": "attack",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "text": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "date": "2026-12-29T16:11:48.000Z",
+   "also": [
+    "BleepingComputer",
+    "SecurityWeek"
+   ],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "anthropic-removes-hidden-claude-desktop-fingerprinting-modul",
+   "cats": [
+    "malware"
+   ],
+   "fig": "iOS",
+   "figLabel": "attack",
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "text": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "date": "2026-12-29T16:11:45.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "qemu-vm-escape-flaw-forces-vps-power-cycles-as-hosting-provi",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "QEMU",
+   "figLabel": "vulnerability",
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "text": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "date": "2026-12-29T16:07:53.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "testing-environment-for-two-ai-models-penetrated-by-attacker",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Google",
+   "figLabel": "vulnerability",
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "text": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+   "source": "The Record",
+   "url": "https://therecord.media/google-gemini-cyberattack-ai",
+   "date": "2026-12-29T15:45:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-82515",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-82515",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-82515",
+   "text": "Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all interfaces by default and mints MCP sessions without any credential, combined with registry tools that pass a caller-supplied provider value to 'pulumi package get-schema', which fetches and runs the named provider.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82515",
+   "date": "2026-12-29T14:19:58.973Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "yale-new-haven-health-to-pay-7-million-for-cybersecurity-fai",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "$7 million",
+   "figLabel": "involved",
+   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+   "text": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.",
+   "source": "The Record",
+   "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+   "date": "2026-12-29T13:27:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "new-bunkerbuster-linux-kernel-flaw-lets-attackers-reach-serv",
    "cats": [
@@ -45,7 +341,9 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
    "date": "2026-12-29T12:28:42.000Z",
-   "also": [],
+   "also": [
+    "SecurityWeek"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -193,7 +491,9 @@
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
    "date": "2026-12-29T08:42:00.000Z",
-   "also": [],
+   "also": [
+    "BleepingComputer"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -202,7 +502,7 @@
    "cats": [
     "malware"
    ],
-   "fig": "Industrial",
+   "fig": "Attack",
    "figLabel": "attack",
    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
    "text": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack.",
@@ -293,7 +593,8 @@
    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
    "date": "2026-12-29T03:48:40.000Z",
    "also": [
-    "BleepingComputer"
+    "BleepingComputer",
+    "The Record"
    ],
    "claim": false,
    "by": "feed"

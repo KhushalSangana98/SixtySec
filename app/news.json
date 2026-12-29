@@ -1,6 +1,352 @@
 {
- "updated": "2026-12-29T04:11:16.162Z",
+ "updated": "2026-12-29T12:59:09.930Z",
  "stories": [
+  {
+   "id": "new-bunkerbuster-linux-kernel-flaw-lets-attackers-reach-serv",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "BunkerBuster",
+   "figLabel": "vulnerability",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "text": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "date": "2026-12-29T12:46:39.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "laravel-livewire-patches-critical-flaw-that-could-let-unauth",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "PHP",
+   "figLabel": "vulnerability",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "text": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "date": "2026-12-29T12:31:15.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "red-hat-takes-ansible-galaxy-offline-following-security-brea",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Hat",
+   "figLabel": "data breach",
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "text": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "date": "2026-12-29T12:28:42.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-161571",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-161571",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-161571",
+   "text": "Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission attempts instead of emailed codes. Unauthenticated attackers knowing a username can submit a chosen code's hash to /api/users/modifypassword, then the code itself, to reset any account password including administrators.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161571",
+   "date": "2026-12-29T12:19:30.227Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-161567",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-161567",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-161567",
+   "text": "Magic before 24.5.10 contains an incorrect authorization vulnerability in the Hyperlambda whitelist sandbox because the io.file.execute and execute-file slots do not require pinned grants. Unauthenticated attackers can call sandbox endpoints granting un-pinned io.file.execute to run any server Hyperlambda file with full trust, exfiltrating the JWT secret to forge root tokens.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161567",
+   "date": "2026-12-29T12:19:29.460Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-161556",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-161556",
+   "figLabel": "severity 9 out of 10",
+   "title": "New critical flaw: CVE-2026-161556",
+   "text": "Multica Desktop through 0.19.0 contains an origin validation vulnerability in createRendererWebPreferences() that disables webSecurity for file:// renderer windows, allowing authenticated workspace guests to read local files.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161556",
+   "date": "2026-12-29T12:19:27.213Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "cisa-warns-of-active-attacks-exploiting-sonicwall-movable-ty",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "SonicWall",
+   "figLabel": "vulnerability",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "text": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "date": "2026-12-29T12:03:05.000Z",
+   "also": [
+    "BleepingComputer",
+    "Security Affairs"
+   ],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "microsoft-defender-fails-to-block-malicious-sites-on-iphones",
+   "cats": [
+    "malware"
+   ],
+   "fig": "iPhones",
+   "figLabel": "attack",
+   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "text": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "date": "2026-12-29T10:56:50.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "citrix-cloud-service-hacked-via-known-apache-vulnerability",
+   "cats": [
+    "vulns",
+    "malware"
+   ],
+   "fig": "Citrix",
+   "figLabel": "vulnerability",
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "text": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "date": "2026-12-29T10:50:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "halopsa-zero-day-halo2shell-exploited-one-day-after-disclosu",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "HaloPSA",
+   "figLabel": "vulnerability",
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "text": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "date": "2026-12-29T10:25:43.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-161469",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-161469",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-161469",
+   "text": "The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic Key vulnerability. Unauthenticated remote attackers can use this hard-coded key to encrypt the username they intend to query and send requests to the system API to retrieve user sensitive data, such as usernames and plain text passwords.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161469",
+   "date": "2026-12-29T09:18:04.570Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "papercut-rolls-out-patches-for-exploited-zero-days",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "PaperCut",
+   "figLabel": "vulnerability",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "text": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "date": "2026-12-29T08:42:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "industrial-automation-giant-phoenix-contact-hit-by-cyberatta",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Industrial",
+   "figLabel": "attack",
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "text": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "date": "2026-12-29T08:22:46.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "hackers-breached-samsung-through-a-vendor-south-korean-lawma",
+   "cats": [
+    "breaches",
+    "malware"
+   ],
+   "fig": "Samsung",
+   "figLabel": "data breach",
+   "title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
+   "text": "Hackers reportedly breached Samsung through a compromised vendor certificate, exposing 1,600+ phone numbers and 145 employee names. A South Korean lawmaker just confirmed what cybersecurity people have been warning about for years: even a company with the biggest security budget in the country can get hit through the back door.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
+   "date": "2026-12-29T08:09:52.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpat",
+   "cats": [
+    "vulns",
+    "malware"
+   ],
+   "fig": "ByteDance",
+   "figLabel": "vulnerability",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "text": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "date": "2026-12-29T07:50:25.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "halo-confirms-hackers-are-exploiting-halo2shell-on-unpatched",
+   "cats": [
+    "malware"
+   ],
+   "fig": "HaloPSA",
+   "figLabel": "attack",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "text": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "date": "2026-12-29T04:18:04.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "lantern-vpn-breach-exposed-android-and-linux-signing-keys-di",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "VPN",
+   "figLabel": "data breach",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "text": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "date": "2026-12-29T04:07:44.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "citrix-says-hacker-stole-customer-data-in-endpoint-managemen",
+   "cats": [
+    "breaches",
+    "malware"
+   ],
+   "fig": "Citrix",
+   "figLabel": "data breach",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "text": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "date": "2026-12-29T03:48:40.000Z",
+   "also": [
+    "BleepingComputer"
+   ],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "papercut-ships-urgent-patches-after-attackers-chain-up-to-4-",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "PaperCut",
+   "figLabel": "vulnerability",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "text": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "date": "2026-12-29T03:36:54.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "what-happens-when-security-teams-give-ai-a-goal-instead-of-a",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Flaw",
+   "figLabel": "vulnerability",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "text": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "date": "2026-12-29T03:18:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "hackers-breached-ansible-galaxy-and-planted-code-targeting-u",
+   "cats": [
+    "breaches",
+    "malware"
+   ],
+   "fig": "GitHub",
+   "figLabel": "data breach",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "text": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "date": "2026-12-29T03:17:05.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "mailcow-warns-of-attacks-targeting-sogo-flaw-that-can-expose",
    "cats": [
@@ -595,7 +941,9 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
    "date": "2026-12-28T03:04:29.000Z",
-   "also": [],
+   "also": [
+    "Security Affairs"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -2401,70 +2749,6 @@
    "date": "2026-12-10T18:00:00.000Z",
    "also": [],
    "claim": false,
-   "by": "editor"
-  },
-  {
-   "id": "whitearmor-new-group-demanding-over-35-million",
-   "cats": [
-    "ransomware"
-   ],
-   "fig": "WhiteArmor",
-   "figLabel": "new extortion group",
-   "title": "WhiteArmor: new group demanding over $35 million",
-   "text": "WhiteArmor appeared in October and lists victims in transport, healthcare and technology, mostly in the Americas. It seems to steal data rather than encrypt it, using weak or stolen passwords. It also tries to recruit company insiders. Its victim claims are not all verified.",
-   "source": "Bitdefender",
-   "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-december-2026",
-   "date": "2026-12-08T12:00:00.000Z",
-   "also": [],
-   "claim": true,
-   "by": "editor"
-  },
-  {
-   "id": "eclipse-ransomware-is-a-rebrand-of-losttrust",
-   "cats": [
-    "ransomware"
-   ],
-   "fig": "Eclipse",
-   "figLabel": "formerly LostTrust",
-   "title": "Eclipse ransomware is a rebrand of LostTrust",
-   "text": "Researchers tied the two names together through shared infrastructure, including a control server. LostTrust has operated since September 2023. Under its new name, Eclipse charges affiliates $300 to join and lets them keep everything from their first successful attack.",
-   "source": "Bitdefender",
-   "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-december-2026",
-   "date": "2026-12-08T12:00:00.000Z",
-   "also": [],
-   "claim": false,
-   "by": "editor"
-  },
-  {
-   "id": "researchers-doubt-n0n-s-long-victim-list",
-   "cats": [
-    "ransomware"
-   ],
-   "fig": "N0n",
-   "figLabel": "claims in doubt",
-   "title": "Researchers doubt N0n’s long victim list",
-   "text": "N0n ranks among the busiest ransomware names by victims posted. Bitdefender advises caution: there are signs the group misrepresents both its operations and who it has hit. A listing on its site should not be read as proof of a breach.",
-   "source": "Bitdefender",
-   "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-december-2026",
-   "date": "2026-12-08T12:00:00.000Z",
-   "also": [],
-   "claim": true,
-   "by": "editor"
-  },
-  {
-   "id": "noname057-publishes-list-of-alleged-russian-dissenters",
-   "cats": [
-    "hackers"
-   ],
-   "fig": "NoName057",
-   "figLabel": "pro-Russian hacktivists",
-   "title": "NoName057 publishes list of alleged Russian dissenters",
-   "text": "The pro-Russian hacktivist group has put out names of people it accuses of dissent. It has claimed four victims in the past two months. Bitdefender notes it is separate from the similarly named NoName ransomware operation.",
-   "source": "Bitdefender",
-   "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-december-2026",
-   "date": "2026-12-08T12:00:00.000Z",
-   "also": [],
-   "claim": true,
    "by": "editor"
   }
  ]

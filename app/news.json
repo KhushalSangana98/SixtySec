@@ -1,6 +1,398 @@
 {
- "updated": "2026-12-30T09:14:05.565Z",
+ "updated": "2026-12-30T17:15:20.448Z",
  "stories": [
+  {
+   "id": "kev-cve-2026-107105",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-107105",
+   "figLabel": "Trellix HX Console",
+   "title": "Attackers are exploiting a Trellix HX Console flaw",
+   "text": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+   "date": "2026-12-30T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2026-149566",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-149566",
+   "figLabel": "Broadcom VMware vCenter",
+   "title": "Attackers are exploiting a VMware vCenter flaw",
+   "text": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. US federal agencies must act by 2027-01-02.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "date": "2026-12-30T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2026-94182",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-94182",
+   "figLabel": "PaperCut NG/MF",
+   "title": "Attackers are exploiting a PaperCut NG/MF flaw",
+   "text": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. US federal agencies must act by 2027-01-02.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+   "date": "2026-12-30T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2026-160616",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-160616",
+   "figLabel": "PaperCut NG/MF",
+   "title": "Attackers are exploiting a PaperCut NG/MF flaw",
+   "text": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings. US federal agencies must act by 2027-01-13.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+   "date": "2026-12-30T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2026-160618",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-160618",
+   "figLabel": "PaperCut NG/MF",
+   "title": "Attackers are exploiting a NG/MF flaw",
+   "text": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account. US federal agencies must act by 2027-01-13.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+   "date": "2026-12-30T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "kev-cve-2026-160619",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "CVE-2026-160619",
+   "figLabel": "PaperCut MF",
+   "title": "Attackers are exploiting a MF flaw",
+   "text": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges. US federal agencies must act by 2027-01-02.",
+   "source": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+   "date": "2026-12-30T18:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "group-kodot",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "Kodot",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: Kodot",
+   "text": "Kodot has been added to a public tracker of ransomware groups. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/kodot",
+   "date": "2026-12-30T17:15:20.448Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "group-nothing",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "Nothing",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: Nothing",
+   "text": "Nothing has been added to a public tracker of ransomware groups. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/nothing",
+   "date": "2026-12-30T17:15:20.448Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "group-nullset",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "NullSet",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: NullSet",
+   "text": "NullSet has been added to a public tracker of ransomware groups. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/nullset",
+   "date": "2026-12-30T17:15:20.448Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "group-red-john",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "Red John",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: Red John",
+   "text": "Red John has been added to a public tracker of ransomware groups. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/redjohn",
+   "date": "2026-12-30T17:15:20.448Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "princess-cruises-phishing-emails-use-real-customer-booking-d",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Cruises",
+   "figLabel": "attack",
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "text": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "date": "2026-12-30T16:31:42.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-162178",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162178",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-162178",
+   "text": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the file /www/cgi-bin/cstecgi.cgi of the component VPN Lease Parser. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The exploit has been published and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162178",
+   "date": "2026-12-30T16:19:16.393Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Attack",
+   "figLabel": "attack",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "text": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "date": "2026-12-30T15:26:18.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "hacker-exploits-critical-citrix-netscaler-flaw-to-obtain-94-",
+   "cats": [
+    "vulns",
+    "malware"
+   ],
+   "fig": "NetScaler",
+   "figLabel": "vulnerability",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "text": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "date": "2026-12-30T15:18:58.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "ubiquiti-patches-critical-authentication-bypass-flaw-in-unif",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "UniFi",
+   "figLabel": "vulnerability",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "text": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "date": "2026-12-30T15:07:26.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "cybercrime-in-2026-an-industry-that-keeps-breaking-records",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Cybercrime",
+   "figLabel": "attack",
+   "title": "Cybercrime in 2026: An Industry That Keeps Breaking Records",
+   "text": "Cybercrime hit new records in 2026, with rising losses, ransomware attacks and AI-powered fraud turning it into a global industry. Cybercrime in 2026: An Industry That Keeps Breaking Records Cybercrime continued to expand in 2026, becoming a more organized and profitable business.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206911/cyber-crime/cybercrime-in-2026-an-industry-that-keeps-breaking-records.html",
+   "date": "2026-12-30T14:40:47.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "slovakia-confirms-cyberattack-on-government-systems",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Attack",
+   "figLabel": "attack",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "text": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+   "source": "The Record",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office",
+   "date": "2026-12-30T13:15:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "ai-agents-breached-dozens-of-systems-in-uzbekistan-hacking-c",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Uzbekistan",
+   "figLabel": "data breach",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "text": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+   "source": "The Record",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "date": "2026-12-30T13:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-dist",
+   "cats": [
+    "vulns",
+    "malware"
+   ],
+   "fig": "Linux",
+   "figLabel": "vulnerability",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "text": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "date": "2026-12-30T12:51:52.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-162129",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162129",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-162129",
+   "text": "A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function cmWEB_ValidCredential in the library libarris_web.so of the component CM Web UI credential handler. Performing a manipulation of the argument credential results in stack-based buffer overflow. It is possible to initiate the attack remotely.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162129",
+   "date": "2026-12-30T12:19:21.480Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "new-macos-rpg-stealer-poses-as-chrome-update-to-steal-passwo",
+   "cats": [
+    "malware"
+   ],
+   "fig": "macOS",
+   "figLabel": "attack",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "text": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "date": "2026-12-30T11:42:48.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-162122",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162122",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-162122",
+   "text": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads to os command injection. The attack can be launched remotely. The exploit has been disclosed publicly and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162122",
+   "date": "2026-12-30T10:18:09.480Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-",
+   "cats": [
+    "malware"
+   ],
+   "fig": "2",
+   "figLabel": "servers",
+   "title": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos",
+   "text": "iPhone stealer P7 hides command servers inside popular logos, stealing passwords, crypto wallets and private messages across 90+ countries. P7 is iPhone stealer that hides its command servers inside images of stolen Nike, Facebook and Telegram logos.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html",
+   "date": "2026-12-30T09:53:16.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "coinbase-says-christmas-day-hack-didn-t-affect-customer-fund",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Christmas",
+   "figLabel": "attack",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "text": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "date": "2026-12-30T09:16:32.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "oscar-health-data-breaches-impact-8-1-million-people",
    "cats": [
@@ -13,6 +405,22 @@
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
    "date": "2026-12-30T09:06:43.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "leaked-cx-shuts-down-after-massive-data-breach-exposed-325-0",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "325,000",
+   "figLabel": "accounts",
+   "title": "Leaked.cx shuts down after massive data breach exposed 325,000 accounts",
+   "text": "Leaked.cx shuts down after hackers steal data from 325,000 accounts, exposing passwords, private messages and cryptocurrency payments. Leaked.cx, a forum and marketplace dedicated to unreleased music, has shut down permanently after an attacker accessed its server and copied its entire database.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html",
+   "date": "2026-12-30T08:36:09.000Z",
    "also": [],
    "claim": false,
    "by": "feed"
@@ -78,7 +486,9 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
    "date": "2026-12-30T02:38:42.000Z",
-   "also": [],
+   "also": [
+    "BleepingComputer"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -309,7 +719,9 @@
    "source": "The Record",
    "url": "https://therecord.media/starlink-hack-vienna-students",
    "date": "2026-12-29T16:45:00.000Z",
-   "also": [],
+   "also": [
+    "Security Affairs"
+   ],
    "claim": false,
    "by": "feed"
   },

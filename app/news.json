@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-30T17:15:20.448Z",
+ "updated": "2026-12-30T22:54:54.385Z",
  "stories": [
+  {
+   "id": "group-cuckleaks",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "CuckLeaks",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: CuckLeaks",
+   "text": "CuckLeaks has been added to a public tracker of ransomware groups. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/cuckleaks",
+   "date": "2026-12-30T22:54:54.385Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "rhode-island-cancels-new-year-court-dates-after-cyberattack",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Rhode",
+   "figLabel": "attack",
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "text": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+   "source": "The Record",
+   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "date": "2026-12-30T19:55:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "singapore-grapples-with-wave-of-cyberattacks-as-hiv-treatmen",
+   "cats": [
+    "ransomware",
+    "malware"
+   ],
+   "fig": "HIV",
+   "figLabel": "ransomware",
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "text": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+   "source": "The Record",
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "date": "2026-12-30T18:30:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "kev-cve-2026-107105",
    "cats": [
@@ -104,6 +153,38 @@
    "by": "official"
   },
   {
+   "id": "cisa-urges-immediate-patching-of-seven-exploited-vulnerabili",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Immediate",
+   "figLabel": "vulnerability",
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "text": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "date": "2026-12-30T17:34:33.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-71999",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-71999",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-71999",
+   "text": "Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to execute arbitrary commands as root. When username validation or authentication fails, weblogin.lua concatenates the original, unvalidated username parameter into a double-quoted argument of a /usr/bin/black_box command run through os.execute, where shell command substitution remains active.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71999",
+   "date": "2026-12-30T17:18:20.977Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
    "id": "group-kodot",
    "cats": [
     "ransomware"
@@ -182,6 +263,54 @@
    "also": [],
    "claim": false,
    "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-162577",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162577",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-162577",
+   "text": "Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because locale validation is commented out. Unauthenticated remote attackers can submit a locale value with a single quote and shell metacharacters, interpolated into a yt-dlp command run via execSync, to execute commands as the service user.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162577",
+   "date": "2026-12-30T16:19:24.450Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-162574",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162574",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-162574",
+   "text": "Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplying an unconstrained role argument during registration. Attackers can submit user[role]=admin in a POST to /auth/user/password/register, sign in without email confirmation, and read or modify users, settings and business records.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162574",
+   "date": "2026-12-30T16:19:23.837Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-162566",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162566",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-162566",
+   "text": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential regardless of configured authentication mode. Unauthenticated attackers can POST username dcim and password dcimadmin on SAML or OIDC installations to obtain site administrator sessions without the identity provider.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162566",
+   "date": "2026-12-30T16:19:22.250Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
   },
   {
    "id": "nvd-cve-2026-162178",
@@ -344,6 +473,22 @@
    "also": [],
    "claim": false,
    "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-162399",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162399",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-162399",
+   "text": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the cluster node.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399",
+   "date": "2026-12-30T10:18:10.000Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
   },
   {
    "id": "nvd-cve-2026-162122",
@@ -739,7 +884,8 @@
    "date": "2026-12-29T16:32:43.000Z",
    "also": [
     "The Record",
-    "SecurityWeek"
+    "SecurityWeek",
+    "Security Affairs"
    ],
    "claim": false,
    "by": "feed"

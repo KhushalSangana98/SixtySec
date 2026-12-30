@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-30T01:50:35.849Z",
+ "updated": "2026-12-30T09:14:05.565Z",
  "stories": [
+  {
+   "id": "oscar-health-data-breaches-impact-8-1-million-people",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "8.1 Million",
+   "figLabel": "people",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "text": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "date": "2026-12-30T09:06:43.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "thousands-of-iphones-infected-with-malware-that-reads-c2-add",
+   "cats": [
+    "malware"
+   ],
+   "fig": "iPhones",
+   "figLabel": "attack",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "text": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "date": "2026-12-30T07:57:59.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "eztaxreturn-data-breach-impacts-2-6-million-people",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "2.6 Million",
+   "figLabel": "people",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "text": "ezTaxReturn provides online services for preparing and filing federal and state tax returns.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "date": "2026-12-30T07:23:20.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "cisa-flags-4-actively-exploited-flaws-in-glpi-carel-and-nu-v",
+   "cats": [
+    "breaches",
+    "vulns"
+   ],
+   "fig": "GLPI",
+   "figLabel": "data breach",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "text": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "date": "2026-12-30T05:18:45.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "apache-software-foundation-breached-via-public-syncope-demo-",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Apache",
+   "figLabel": "data breach",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "text": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "date": "2026-12-30T02:38:42.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "nvd-cve-2026-161581",
    "cats": [
@@ -110,7 +191,9 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
    "date": "2026-12-29T19:17:32.000Z",
-   "also": [],
+   "also": [
+    "SecurityWeek"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -243,7 +326,8 @@
    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
    "date": "2026-12-29T16:32:43.000Z",
    "also": [
-    "The Record"
+    "The Record",
+    "SecurityWeek"
    ],
    "claim": false,
    "by": "feed"
@@ -360,7 +444,9 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
    "date": "2026-12-29T12:46:39.000Z",
-   "also": [],
+   "also": [
+    "BleepingComputer"
+   ],
    "claim": false,
    "by": "feed"
   },

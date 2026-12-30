@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-29T20:43:37.327Z",
+ "updated": "2026-12-30T01:50:35.849Z",
  "stories": [
+  {
+   "id": "nvd-cve-2026-161581",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-161581",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-161581",
+   "text": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+   "date": "2026-12-30T00:19:15.360Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-161538",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-161538",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-161538",
+   "text": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has been published and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
+   "date": "2026-12-30T00:19:14.583Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-161531",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-161531",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-161531",
+   "text": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161531",
+   "date": "2026-12-29T23:18:09.977Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
   {
    "id": "nvd-cve-2026-162078",
    "cats": [
@@ -194,7 +242,9 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
    "date": "2026-12-29T16:32:43.000Z",
-   "also": [],
+   "also": [
+    "The Record"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -212,7 +262,8 @@
    "date": "2026-12-29T16:11:48.000Z",
    "also": [
     "BleepingComputer",
-    "SecurityWeek"
+    "SecurityWeek",
+    "Security Affairs"
    ],
    "claim": false,
    "by": "feed"

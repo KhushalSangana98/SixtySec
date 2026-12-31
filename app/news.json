@@ -1,6 +1,104 @@
 {
- "updated": "2026-12-30T22:54:54.385Z",
+ "updated": "2026-12-31T03:36:28.573Z",
  "stories": [
+  {
+   "id": "nvd-cve-2026-162879",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162879",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-162879",
+   "text": "Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated download-pdf and download-txt endpoints that allows attackers to read any file under the files/ root via ../ sequences in the file parameter. Attackers can read files/config/appsettings.json to obtain the magic:auth:secret signing key, forge a root JWT, and execute Hyperlambda code through the evaluator endpoint.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162879",
+   "date": "2026-12-31T03:18:09.103Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2022-51038",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2022-51038",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2022-51038",
+   "text": "Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge JWT access tokens using a hard-coded signing key. Attackers can sign tokens with the shipped virtocommerce.pfx key carrying the __administrator role to list accounts and create administrator accounts via the platform API.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51038",
+   "date": "2026-12-31T03:18:06.590Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "zoho-confirms-hackers-stole-customer-data-after-compromising",
+   "cats": [
+    "breaches",
+    "malware"
+   ],
+   "fig": "Zoho",
+   "figLabel": "data breach",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "text": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "date": "2026-12-31T01:18:44.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-162819",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162819",
+   "figLabel": "severity 9.3 out of 10",
+   "title": "New critical flaw: CVE-2026-162819",
+   "text": "BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influenced target content can prompt-inject agents into calling browser_run_code_unsafe, browser_file_upload or browser_drop to access other engagements' workspaces, browser profiles and audit data.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162819",
+   "date": "2026-12-31T01:18:21.077Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "ai-assisted-hackers-abused-halopsa-ticket-api-weeks-before-h",
+   "cats": [
+    "malware"
+   ],
+   "fig": "HaloPSA",
+   "figLabel": "attack",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "text": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "date": "2026-12-31T01:14:13.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "pluginsGLPI",
+   "figLabel": "exploited",
+   "title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog",
+   "text": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog. The U.S.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "date": "2026-12-30T23:00:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "group-cuckleaks",
    "cats": [
@@ -157,14 +255,16 @@
    "cats": [
     "vulns"
    ],
-   "fig": "Immediate",
+   "fig": "Flaw",
    "figLabel": "vulnerability",
    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
    "text": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.",
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
    "date": "2026-12-30T17:34:33.000Z",
-   "also": [],
+   "also": [
+    "BleepingComputer"
+   ],
    "claim": false,
    "by": "feed"
   },

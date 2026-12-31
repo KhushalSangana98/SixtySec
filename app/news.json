@@ -1,6 +1,184 @@
 {
- "updated": "2026-12-31T11:30:39.860Z",
+ "updated": "2026-12-31T18:58:04.015Z",
  "stories": [
+  {
+   "id": "group-egregor",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "egregor",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: egregor",
+   "text": "egregor has been added to a public tracker of ransomware groups. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/egregor",
+   "date": "2026-12-31T18:58:04.015Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "ai-giants-under-attack-google-suffers-data-theft-anthropic-s",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Google",
+   "figLabel": "data breach",
+   "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+   "text": "Hackers targeted Google and Anthropic in attempts to steal valuable AI technology, but only Google’s breach resulted in data theft. Anthropic has confirmed that attackers tried to break into its systems around the same time as the Google Gemini breach. The attempt failed, preventing another major security incident.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html",
+   "date": "2026-12-31T18:11:06.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "vail-resorts-data-breach-exposed-personal-info-of-8-9-millio",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Vail",
+   "figLabel": "data breach",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "text": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "date": "2026-12-31T15:49:47.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "zerotier-discloses-breach-linked-to-suspected-zero-day-urges",
+   "cats": [
+    "breaches",
+    "vulns"
+   ],
+   "fig": "ZeroTier",
+   "figLabel": "data breach",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "text": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "date": "2026-12-31T15:17:26.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "italian-luxury-brand-brunello-cucinelli-confirms-data-theft-",
+   "cats": [
+    "ransomware",
+    "breaches"
+   ],
+   "fig": "Italian",
+   "figLabel": "ransomware",
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "text": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+   "source": "The Record",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "date": "2026-12-31T14:37:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "france-pulls-the-plug-on-state-websites-amid-unprecedented-h",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Attack",
+   "figLabel": "attack",
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "text": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+   "source": "The Record",
+   "url": "https://therecord.media/france-cyberattacks-website-offline",
+   "date": "2026-12-31T14:15:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-163473",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163473",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-163473",
+   "text": "Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /admin/git/github/callback handler that only validates a JWT state token also issued to anonymous visitors. Unauthenticated attackers can complete the manifest flow with their own GitHub App to overwrite GitHub credentials, taking over login, repository access, and webhook-triggered builds.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163473",
+   "date": "2026-12-31T13:17:56.010Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-163465",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163465",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-163465",
+   "text": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated remote attackers can start, stop, install and reconfigure plugins, rewriting a plugin's service_url to redirect chat and render requests to attacker-controlled servers.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163465",
+   "date": "2026-12-31T13:17:53.927Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-163464",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163464",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-163464",
+   "text": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers can submit a plan that swarm coding agents execute with permission prompts disabled, achieving remote code execution as the Guaardvark user.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163464",
+   "date": "2026-12-31T13:17:53.717Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "spanish-soccer-federation-hit-by-cyberattack-ahead-of-winter",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Attack",
+   "figLabel": "attack",
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "text": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+   "source": "The Record",
+   "url": "https://therecord.media/spain-football-rfef-cyberattack",
+   "date": "2026-12-31T13:15:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "github-rushes-to-fix-flaw-that-could-compromise-ci-cd-workfl",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "GitHub",
+   "figLabel": "vulnerability",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "text": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "date": "2026-12-31T11:54:01.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "nvd-cve-2026-162750",
    "cats": [
@@ -77,7 +255,10 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
    "date": "2026-12-31T08:51:31.000Z",
-   "also": [],
+   "also": [
+    "BleepingComputer",
+    "Security Affairs"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -93,7 +274,9 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
    "date": "2026-12-31T08:48:35.000Z",
-   "also": [],
+   "also": [
+    "Security Affairs"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -162,6 +345,22 @@
    "by": "official"
   },
   {
+   "id": "nvd-cve-2026-162911",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162911",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-162911",
+   "text": "MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding unfiltered SIP call data in ExecIf() and $[...] expressions. Attackers calling through a trunk can send a crafted caller number containing ')' and ':' characters to add a MixMonitor application that executes OS commands as root.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162911",
+   "date": "2026-12-31T04:18:04.053Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
    "id": "nvd-cve-2026-162879",
    "cats": [
     "cves"
@@ -206,7 +405,9 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
    "date": "2026-12-31T01:18:44.000Z",
-   "also": [],
+   "also": [
+    "BleepingComputer"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -4006,22 +4207,6 @@
    "also": [],
    "claim": false,
    "by": "feed"
-  },
-  {
-   "id": "nemesiis-one-web-request-can-hijack-windows-servers",
-   "cats": [
-    "cves"
-   ],
-   "fig": "CVE-2026-142748",
-   "figLabel": "ASP.NET on IIS",
-   "title": "NemesIIS: one web request can hijack Windows servers",
-   "text": "A single crafted request can run code on Windows web servers using ASP.NET with IIS, even with default applications. CISA urged immediate patching on December 10. A related bug, CVE-2026-105519, joined its exploited list as well.",
-   "source": "CISA",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-   "date": "2026-12-10T18:00:00.000Z",
-   "also": [],
-   "claim": false,
-   "by": "editor"
   }
  ]
 }

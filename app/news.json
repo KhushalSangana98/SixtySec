@@ -1,6 +1,166 @@
 {
- "updated": "2026-12-31T03:36:28.573Z",
+ "updated": "2026-12-31T11:30:39.860Z",
  "stories": [
+  {
+   "id": "nvd-cve-2026-162750",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162750",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-162750",
+   "text": "A security flaw has been discovered in InHand Networks IR302 up to 3.5.119. Affected by this issue is some unknown functionality of the file tcpdump.cgi. Performing a manipulation of the argument iface results in os command injection. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162750",
+   "date": "2026-12-31T11:18:11.893Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "in-other-news-anthropic-foils-cyberattacks-100k-starlink-hac",
+   "cats": [
+    "malware"
+   ],
+   "fig": "$100K",
+   "figLabel": "involved",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "text": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "date": "2026-12-31T10:47:21.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "vCenter",
+   "figLabel": "vulnerability",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "text": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "date": "2026-12-31T10:30:44.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "zoho-customer-data-exfiltrated-in-social-engineering-attack",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Zoho",
+   "figLabel": "attack",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "text": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "date": "2026-12-31T10:11:07.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "anthropic-also-faced-cyberattack-similar-to-one-that-led-to-",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Anthropic",
+   "figLabel": "attack",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "text": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "date": "2026-12-31T08:51:31.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "cisa-flags-8-actively-exploited-flaws-in-trellix-hx-vmware-v",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "vCenter",
+   "figLabel": "vulnerability",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "text": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "date": "2026-12-31T08:48:35.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-162740",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162740",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-162740",
+   "text": "A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component Web Server CGI Interface. Executing a manipulation of the argument ParameterArray can lead to os command injection. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162740",
+   "date": "2026-12-31T08:19:17.853Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-162739",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162739",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-162739",
+   "text": "A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerability is the function Lan1_SetIpv4StaticIp/Lan2_SetIpv4StaticIp of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component LAN IPv4 Static IP Command. Performing a manipulation of the argument ParameterArray results in os command injection. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162739",
+   "date": "2026-12-31T08:19:17.603Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "new-vim-flaw-allows-linux-macos-command-execution-when-openi",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "macOS",
+   "figLabel": "vulnerability",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "text": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "date": "2026-12-31T08:15:23.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-162635",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162635",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-162635",
+   "text": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Impacted is the function power_control_api of the file platform/adcs/power_ctrl.c of the component ADCS Power Control Telecommand Handler. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162635",
+   "date": "2026-12-31T06:18:18.030Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
   {
    "id": "nvd-cve-2026-162879",
    "cats": [
@@ -78,6 +238,22 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
    "date": "2026-12-31T01:14:13.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "european-banks-shut-off-online-services-as-cyberattacks-surg",
+   "cats": [
+    "malware"
+   ],
+   "fig": "European",
+   "figLabel": "attack",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "text": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+   "source": "The Record",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "date": "2026-12-31T00:00:00.000Z",
    "also": [],
    "claim": false,
    "by": "feed"

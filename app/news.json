@@ -1,6 +1,183 @@
 {
- "updated": "2027-01-01T15:59:26.453Z",
+ "updated": "2027-01-01T22:06:33.372Z",
  "stories": [
+  {
+   "id": "group-leaknet",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "Leaknet",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: Leaknet",
+   "text": "Leaknet has been added to a public tracker of ransomware groups. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/leaknet",
+   "date": "2027-01-01T22:06:33.372Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "group-redpipe",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "Redpipe",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: Redpipe",
+   "text": "Redpipe has been added to a public tracker of ransomware groups. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/redpipe",
+   "date": "2027-01-01T22:06:33.372Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "nvd-cve-2026-163799",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163799",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-163799",
+   "text": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163799",
+   "date": "2027-01-01T21:18:03.117Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-156503",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-156503",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-156503",
+   "text": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503",
+   "date": "2027-01-01T20:18:34.843Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse",
+   "cats": [
+    "malware"
+   ],
+   "fig": "IoT",
+   "figLabel": "attack",
+   "title": "Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control",
+   "text": "Linux/VC2 is a stealthy IoT botnet combining DDoS attacks, proxy abuse and remote control to compromise Linux devices. A new Linux botnet called Linux/VC2 is targeting internet-connected devices, including routers, IP cameras, DVRs and small Linux servers.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html",
+   "date": "2027-01-01T18:53:42.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-kno",
+   "cats": [
+    "cves",
+    "vulns"
+   ],
+   "fig": "HaloPSA",
+   "figLabel": "exploited",
+   "title": "U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog",
+   "text": "U.S. CISA adds Halo Service Solutions HaloPSA vulnerability CVE-2026-160777 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Halo Service Solutions HaloPSA flaw, tracked as CVE-2026-160777 (CVSS score 4.0 of 9.3), to its Known Exploited Vulnerabilities (KEV) catalog.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+   "date": "2027-01-01T18:29:07.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2027-26760",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2027-26760",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2027-26760",
+   "text": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the sort-index and batch-update routes with a chosen contentType to read admin::user entries and a Super Admin's password reset token, taking over the administrator account.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26760",
+   "date": "2027-01-01T18:19:24.063Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-163973",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163973",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-163973",
+   "text": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can register an allowlisted interpreter like python3 -m webbrowser with a malicious BROWSER environment variable to execute shell commands as the application user.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163973",
+   "date": "2027-01-01T18:19:21.750Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2027-26756",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2027-26756",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2027-26756",
+   "text": "Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration and read files. Attackers can POST to /Plugins/JMSFusion/Configuration to set ScriptDirectory to root, then read the Jellyfin database via /slider to steal administrator access tokens.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26756",
+   "date": "2027-01-01T17:17:42.097Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2027-26730",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2027-26730",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2027-26730",
+   "text": "Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attackers can send GET or DELETE requests to /cozy-nest/image to read files like /proc/self/cmdline, disclosing --api-auth and --gradio-auth credentials, or remove files.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26730",
+   "date": "2027-01-01T17:17:41.897Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "north-korea-where-cybercrime-pays-the-state-s-bills",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Korea",
+   "figLabel": "attack",
+   "title": "North Korea, Where Cybercrime Pays the State’s Bills",
+   "text": "North Korea uses crypto theft, cyberattacks and fake IT workers to generate billions in revenue and help fund its state programs. North Korea uses crypto theft, cyberattacks and fake IT workers to generate billions in revenue and help fund its state programs.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/207000/cyber-crime/north-korea-where-cybercrime-pays-the-states-bills.html",
+   "date": "2027-01-01T16:59:54.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "nvd-cve-2026-163905",
    "cats": [
@@ -564,7 +741,9 @@
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
    "date": "2026-12-31T10:11:07.000Z",
-   "also": [],
+   "also": [
+    "Security Affairs"
+   ],
    "claim": false,
    "by": "feed"
   },

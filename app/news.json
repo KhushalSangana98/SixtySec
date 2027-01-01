@@ -1,6 +1,87 @@
 {
- "updated": "2027-01-01T00:15:54.520Z",
+ "updated": "2027-01-01T07:31:22.239Z",
  "stories": [
+  {
+   "id": "group-blackledger",
+   "cats": [
+    "ransomware"
+   ],
+   "fig": "Blackledger",
+   "figLabel": "newly listed group",
+   "title": "New ransomware name tracked: Blackledger",
+   "text": "Blackledger has been added to a public tracker of ransomware groups. It may be a new crew or an older one under a new name, so treat its claims with caution.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/group/blackledger",
+   "date": "2027-01-01T07:31:22.239Z",
+   "also": [],
+   "claim": true,
+   "by": "tracker"
+  },
+  {
+   "id": "foxit-confirms-admin-console-breach-urges-microsoft-entra-us",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Foxit",
+   "figLabel": "data breach",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "text": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "date": "2027-01-01T07:02:29.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "zapier-breach-exposes-customer-records-and-may-have-compromi",
+   "cats": [
+    "breaches"
+   ],
+   "fig": "Zapier",
+   "figLabel": "data breach",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "text": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "date": "2027-01-01T06:54:38.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "cisa-orders-federal-agencies-to-patch-halopsa-by-january-3-a",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "HaloPSA",
+   "figLabel": "vulnerability",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "text": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "date": "2027-01-01T05:47:13.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ranso",
+   "cats": [
+    "ransomware",
+    "breaches"
+   ],
+   "fig": "Round-up",
+   "figLabel": "ransomware",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "text": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "date": "2027-01-01T02:03:26.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "nvd-cve-2026-162960",
    "cats": [
@@ -45,7 +126,9 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
    "date": "2026-12-31T20:56:54.000Z",
-   "also": [],
+   "also": [
+    "Security Affairs"
+   ],
    "claim": false,
    "by": "feed"
   },
@@ -146,6 +229,38 @@
    "also": [],
    "claim": false,
    "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-163527",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163527",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-163527",
+   "text": "MONAI Label 0.1.0 before 0.8.9 contains an insecure default initialization vulnerability that allows unauthenticated attackers to access the server because start_server binds to all interfaces while MONAI_LABEL_AUTH_ENABLE defaults to false. Attackers with network access can read and modify studies, images and labels through datastore endpoints and invoke administrative API operations.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163527",
+   "date": "2026-12-31T13:18:07.687Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-163474",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163474",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-163474",
+   "text": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers knowing a connected repository name can forge pull request payloads pointing to attacker-controlled repositories, running build scripts with environment variables and Git access tokens exposed.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163474",
+   "date": "2026-12-31T13:17:56.210Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
   },
   {
    "id": "nvd-cve-2026-163473",

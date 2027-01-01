@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-31T18:58:04.015Z",
+ "updated": "2027-01-01T00:15:54.520Z",
  "stories": [
+  {
+   "id": "nvd-cve-2026-162960",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162960",
+   "figLabel": "severity 10 out of 10",
+   "title": "New critical flaw: CVE-2026-162960",
+   "text": "A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipulation of the argument command/ping_times/ping_size leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162960",
+   "date": "2026-12-31T23:18:16.320Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-162950",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162950",
+   "figLabel": "severity 9.9 out of 10",
+   "title": "New critical flaw: CVE-2026-162950",
+   "text": "A weakness has been identified in Tenda AC15 15.03.05.19. Affected by this vulnerability is the function fromSetWirelessRepeat of the file /goform/WifiExtraSet. This manipulation of the argument wpapsk_crypto causes buffer overflow. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162950",
+   "date": "2026-12-31T21:18:02.043Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "virginia-declares-state-of-emergency-over-escalating-ai-cybe",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Attack",
+   "figLabel": "attack",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "text": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "date": "2026-12-31T20:56:54.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "group-egregor",
    "cats": [

@@ -1,6 +1,88 @@
 {
- "updated": "2027-01-01T07:31:22.239Z",
+ "updated": "2027-01-01T15:59:26.453Z",
  "stories": [
+  {
+   "id": "nvd-cve-2026-163905",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163905",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-163905",
+   "text": "NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts can call actions like uiSchemaTemplates:get to read other users' e-mails and roles and grant themselves the admin role.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163905",
+   "date": "2027-01-01T15:17:32.033Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-sessio",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "iOS",
+   "figLabel": "vulnerability",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "text": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.…",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "date": "2027-01-01T13:31:39.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "ai-powered-autonomous-pentesting-in-2027-why-proof-of-exploi",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Flaw",
+   "figLabel": "vulnerability",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "text": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "date": "2027-01-01T11:30:00.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "projectdiscovery-s-own-ai-agents-push-credential-stealing-co",
+   "cats": [
+    "vulns"
+   ],
+   "fig": "Nuclei",
+   "figLabel": "vulnerability",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "text": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "date": "2027-01-01T11:20:28.000Z",
+   "also": [],
+   "claim": false,
+   "by": "feed"
+  },
+  {
+   "id": "anthropic-admits-sharing-claude-chat-titles-with-fraud-detec",
+   "cats": [
+    "malware"
+   ],
+   "fig": "Claude",
+   "figLabel": "attack",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "text": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "date": "2027-01-01T10:32:44.000Z",
+   "also": [
+    "Security Affairs"
+   ],
+   "claim": false,
+   "by": "feed"
+  },
   {
    "id": "group-blackledger",
    "cats": [
@@ -66,6 +148,54 @@
    "by": "feed"
   },
   {
+   "id": "nvd-cve-2026-163768",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163768",
+   "figLabel": "severity 9.1 out of 10",
+   "title": "New critical flaw: CVE-2026-163768",
+   "text": "WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset tokens. Attackers knowing a client's email can request a token, guess all values via /client/api/resetPassword, reset the password and TOTP secret, and read WireGuard private keys.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163768",
+   "date": "2027-01-01T03:17:42.807Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-163741",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163741",
+   "figLabel": "severity 9.1 out of 10",
+   "title": "New critical flaw: CVE-2026-163741",
+   "text": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respondent's vendor account or register a new one, then read and modify that vendor's surveys, answers and documents.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163741",
+   "date": "2027-01-01T03:17:37.440Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-163740",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163740",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-163740",
+   "text": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit directories treating empty-password binds as unauthenticated success via WebDAV, SOAP, or OpenID-enabled logins to open that user's session.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163740",
+   "date": "2027-01-01T03:17:37.237Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
    "id": "threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ranso",
    "cats": [
     "ransomware",
@@ -94,6 +224,22 @@
    "source": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162960",
    "date": "2026-12-31T23:18:16.320Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
+  },
+  {
+   "id": "nvd-cve-2026-162952",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-162952",
+   "figLabel": "severity 9.1 out of 10",
+   "title": "New critical flaw: CVE-2026-162952",
+   "text": "A vulnerability was detected in D-Link DIR-868L 2.03b01/2.05WWB02. This affects the function SetSysEmailSettings of the file /etc/events/SENDMAIL.php of the component HNAP1. Performing a manipulation of the argument SMTPServerAddress results in os command injection. The attack is possible to be carried out remotely. The exploit is now public and may be used.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162952",
+   "date": "2026-12-31T21:18:02.707Z",
    "also": [],
    "claim": false,
    "by": "official"
@@ -131,6 +277,22 @@
    ],
    "claim": false,
    "by": "feed"
+  },
+  {
+   "id": "nvd-cve-2026-163630",
+   "cats": [
+    "cves"
+   ],
+   "fig": "CVE-2026-163630",
+   "figLabel": "severity 9.8 out of 10",
+   "title": "New critical flaw: CVE-2026-163630",
+   "text": "imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt_secret value. Attackers can sign HS256 tokens for any user id to impersonate that user and read, modify, or delete their images, even with REQUIRE_LOGIN enabled.",
+   "source": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163630",
+   "date": "2026-12-31T19:18:38.280Z",
+   "also": [],
+   "claim": false,
+   "by": "official"
   },
   {
    "id": "group-egregor",
@@ -618,7 +780,9 @@
    "source": "The Record",
    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
    "date": "2026-12-31T00:00:00.000Z",
-   "also": [],
+   "also": [
+    "Security Affairs"
+   ],
    "claim": false,
    "by": "feed"
   },
